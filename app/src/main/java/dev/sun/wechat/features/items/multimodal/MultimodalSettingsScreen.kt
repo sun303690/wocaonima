@@ -7,7 +7,10 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -460,19 +463,25 @@ private fun VisionApiContent() {
                             modifier = Modifier.padding(bottom = 6.dp),
                         )
                     }
-                    models.forEach { preset ->
-                        Text(
-                            text = if (preset == model) "✓ $preset" else preset,
-                            fontSize = 15.sp,
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .clickable {
-                                    model = preset
-                                    MultimodalEngine.visionModel = preset
-                                    showModels = false
-                                }
-                                .padding(vertical = 7.dp),
-                        )
+                    LazyColumn(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(max = 280.dp),
+                    ) {
+                        items(models) { preset ->
+                            Text(
+                                text = if (preset == model) "✓ $preset" else preset,
+                                fontSize = 15.sp,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .clickable {
+                                        model = preset
+                                        MultimodalEngine.visionModel = preset
+                                        showModels = false
+                                    }
+                                    .padding(vertical = 7.dp),
+                            )
+                        }
                     }
                     MiuixCompatTextField(
                         value = custom,
@@ -618,19 +627,25 @@ private fun TextApiContent() {
                             modifier = Modifier.padding(bottom = 6.dp),
                         )
                     }
-                    models.forEach { preset ->
-                        Text(
-                            text = if (preset == model) "✓ $preset" else preset,
-                            fontSize = 15.sp,
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .clickable {
-                                    model = preset
-                                    MultimodalEngine.textModel = preset
-                                    showModels = false
-                                }
-                                .padding(vertical = 7.dp),
-                        )
+                    LazyColumn(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(max = 280.dp),
+                    ) {
+                        items(models) { preset ->
+                            Text(
+                                text = if (preset == model) "✓ $preset" else preset,
+                                fontSize = 15.sp,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .clickable {
+                                        model = preset
+                                        MultimodalEngine.textModel = preset
+                                        showModels = false
+                                    }
+                                    .padding(vertical = 7.dp),
+                            )
+                        }
                     }
                     MiuixCompatTextField(
                         value = custom,

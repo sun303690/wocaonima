@@ -1024,7 +1024,7 @@ object ApplyGlobalBackground : ClickableFeature(), IResolveDex {
     private fun findOverlay(decor: ViewGroup): ImageView? {
         for (index in 0 until decor.childCount) {
             val child = decor.getChildAt(index)
-            if (child is ImageView && child.tag == OVERLAY_TAG) {
+            if (child is ImageView && (child.tag as? String) == OVERLAY_TAG) {
                 return child
             }
         }

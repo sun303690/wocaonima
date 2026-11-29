@@ -54,7 +54,7 @@ object WeContactHeaderApi : ApiFeature(), IResolveDex {
             val root = args[0] as View
             // The host only creates its ViewHolder after the preference is attached.
             if (root.tag == null) return@hookAfter
-            root.findViewsWhich { it.tag == ROW_TAG }.toList().forEach {
+            root.findViewsWhich { (it.tag as? String) == ROW_TAG }.toList().forEach {
                 (it.parent as ViewGroup).removeView(it)
             }
             if (providers.isEmpty()) return@hookAfter

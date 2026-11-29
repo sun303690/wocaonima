@@ -170,7 +170,9 @@ private fun paint(forceHide: Boolean = false) {
         logMissingBar(show, "no LauncherUI decor")
         return
     }
-    val dots = decor.findViewsWhich { it.tag == DOT_TAG }.toList()
+    // 不能写成 `it.tag == DOT_TAG`：微信会把 bean（如群待办的 GroupTodo）挂在自己的 View.tag 上，
+    // 那行会编译成 Intrinsics.areEqual(bean, "wekit_hidden_dot") → bean.equals(String) → CCE。
+    val dots = decor.findViewsWhich { (it.tag as? String) == DOT_TAG }.toList()
 
     if (!show) {
         dots.forEach { it.visibility = View.GONE }
@@ -319,7 +321,7 @@ private fun barFor(title: View): Bar? {
     val titleRight = windowX(title) + title.width
     val icons = toolbar.findViewsWhich { candidate ->
         candidate !== title && candidate.isClickable && candidate.isShown && candidate.width > 0 &&
-            candidate.tag != DOT_TAG && windowX(candidate) >= titleRight
+            (candidate.tag as? String) != DOT_TAG && windowX(candidate) >= titleRight
     }.toList()
     val icon = icons.minByOrNull { windowX(it) } ?: return null
     return climbToIconGroup(icon, toolbar)
