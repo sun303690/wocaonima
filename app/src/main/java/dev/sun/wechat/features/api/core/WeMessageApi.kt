@@ -193,7 +193,10 @@ object WeMessageApi : ApiFeature(), IResolveDex {
             }
         }
     }
-    private val classImportMultiVideo by dexClass {
+    // 8.0.80 把 "get video file name, dataString " 这条日志裁掉了，双串 AND 在 8.0.80 落空；
+    // 但单串在 8.0.78 上会命中 3 个类（pluginsdk.model.f3 等），dexClass 多命中会直接抛错，
+    // 所以这里保留原双串（8.0.78 唯一命中）并允许失败：8.0.80 上该项降级，不影响其它 hook。
+    private val classImportMultiVideo by dexClass(allowFailure = true) {
         matcher {
             usingEqStrings("MicroMsg.GetVideoMetadata", "get video file name, dataString ")
         }

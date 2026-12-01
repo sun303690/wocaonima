@@ -1,0 +1,4886 @@
+{
+ "8.0.78": [
+  [
+   "WeAuthApi:classNetSceneJSLogin",
+   "OK",
+   "1 cand | Lbo0/c;::<init>"
+  ],
+  [
+   "WeContactApi:ctorNetSceneVerifyUser",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/model/p3;::<init>"
+  ],
+  [
+   "WeContactApi:ctorNetSceneVerifyUserProbe",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeContactLabelApi:classNetSceneModifyContactLabelList",
+   "OK",
+   "1 cand | Lmf3/e;::<init>"
+  ],
+  [
+   "WeContactLabelApi:classNetSceneAddContactLabel",
+   "OK",
+   "2 cand | Lmf3/a;::<init>; Lmf3/a;::<init>"
+  ],
+  [
+   "WeConversationApi:classConversationStorage",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/l4;::<init>"
+  ],
+  [
+   "WeConversationApi:methodUpdateUnreadByTalker",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/l4;::b0"
+  ],
+  [
+   "WeConversationApi:methodDelChatContact",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/l4;::k"
+  ],
+  [
+   "WeConversationApi:methodClearConvRedHintsOnMarkRead",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeConversationApi:methodClearEcsGiftRedLabel",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeConversationApi:methodHiddenConvParent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/l4;::Q"
+  ],
+  [
+   "WeConversationApi:methodGetConvByName",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeConversationApi:methodUpdateConversationByObject",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeConversationApi:methodChatroomStorageGetMemberCount",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/a3;::y1"
+  ],
+  [
+   "WeConversationApi:classChatroomMember",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/z2;::M0"
+  ],
+  [
+   "WeConversationApi:methodSetDnd",
+   "OK",
+   "1 cand | Lb41/d2;::s0"
+  ],
+  [
+   "WeConversationApi:methodSetNoDnd",
+   "OK",
+   "1 cand | Lb41/d2;::C0"
+  ],
+  [
+   "WeConversationApi:methodGetRoomService",
+   "OK",
+   "1 cand | Luf0/e;::bj"
+  ],
+  [
+   "WeConversationApi:methodRoomOpLogRequest",
+   "OK",
+   "1 cand | Lcom/tencent/mm/roomsdk/model/factory/f;::b"
+  ],
+  [
+   "WeConversationApi:methodIsPlacedTop",
+   "OK",
+   "2 cand | Lcom/tencent/mm/storage/l4;::J; Lcom/tencent/mm/storage/l4;::K"
+  ],
+  [
+   "WeConversationApi:methodSetPlacedTop",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/l4;::S"
+  ],
+  [
+   "WeConversationApi:methodUnSetPlacedTop",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/l4;::V"
+  ],
+  [
+   "WeConversationApi:methodBuildModContactOplog",
+   "OK",
+   "1 cand | Lb41/d2;::n"
+  ],
+  [
+   "WeConversationApi:methodNotifyConversationChanged",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeConversationApi:methodGetConversationByTalker",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/l4;::p"
+  ],
+  [
+   "WeConversationApi:methodDoDeleteConversation",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/u1;::d"
+  ],
+  [
+   "WeDatabaseApi:classMmKernel",
+   "OK",
+   "1 cand | Lgp0/j1;::h"
+  ],
+  [
+   "WeDatabaseApi:methodGetStorage",
+   "OK",
+   "1 cand | Lgp0/j1;::x"
+  ],
+  [
+   "WeDatabaseApi:classCoreStorage",
+   "OK",
+   "1 cand | Lgp0/b0;::<init>"
+  ],
+  [
+   "WeDatabaseApi:classConfigStorage",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/q3;::f"
+  ],
+  [
+   "WeDatabaseApi:classSqliteDbWrapper",
+   "WARN",
+   "类级命中但无单方法满足: ['Lkh5/b0;']"
+  ],
+  [
+   "WeDatabaseApi:methodSqliteWrapperRawQuery",
+   "SIG",
+   "串命中但签名不符: b0;.A(Ljava/lang/String;,Ljava/lang/String;)Z"
+  ],
+  [
+   "WeGroupApi:ctorAddMember",
+   "OK",
+   "1 cand | Lqn/m;::<init>"
+  ],
+  [
+   "WeGroupApi:ctorDelMember",
+   "OK",
+   "1 cand | Lqn/p;::<init>"
+  ],
+  [
+   "WeGroupApi:ctorInviteMember",
+   "OK",
+   "1 cand | Lqn/x;::<init>"
+  ],
+  [
+   "WeMessageApi:classNetSceneSendMsg",
+   "OK",
+   "1 cand | Lv51/r0;::J"
+  ],
+  [
+   "WeMessageApi:classNetSceneQueue",
+   "OK",
+   "1 cand | Lcom/tencent/mm/modelbase/r1;::h"
+  ],
+  [
+   "WeMessageApi:classNetSceneBase",
+   "OK",
+   "1 cand | Lcom/tencent/mm/modelbase/m1;::dispatch"
+  ],
+  [
+   "WeMessageApi:classNetSceneObserverOwner",
+   "OK",
+   "2 cand | Lcom/tencent/mm/modelbase/r1;::b; Ljf5/h;::getLogTag"
+  ],
+  [
+   "WeMessageApi:methodGetSendMsgObject",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMessageApi:methodPostToQueue",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMessageApi:classPatMsgExtension",
+   "OK",
+   "1 cand | Lnv3/l;::nj"
+  ],
+  [
+   "WeMessageApi:ctorNetSceneSendPat",
+   "OK",
+   "1 cand | Lqv3/b;::<init>"
+  ],
+  [
+   "WeMessageApi:ctorNetSceneRevokeMsg",
+   "OK",
+   "1 cand | Lcom/tencent/mm/modelsimple/d1;::<init>"
+  ],
+  [
+   "WeMessageApi:ctorNetSceneSendMsg",
+   "SIG",
+   "串命中但签名不符: r0;.<init>(Ljava/lang/String;,Ljava/lang/String;,I,I,Ljava/lang/Object;,Ljava/lang/String;)V"
+  ],
+  [
+   "WeMessageApi:classImportMultiVideo",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/model/f3;::f"
+  ],
+  [
+   "WeMessageApi:classAppMessage",
+   "OK",
+   "2 cand | Ldx0/r;::v; Ldx0/r;::d"
+  ],
+  [
+   "WeMessageApi:methodSendAppMsg",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/model/app/k0;::M"
+  ],
+  [
+   "WeMessageApi:methodShareFile",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMessageApi:classMsgInfo",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/e9;::k3"
+  ],
+  [
+   "WeMessageApi:classMsgInfoStorage",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/f9;::<init>"
+  ],
+  [
+   "WeMessageApi:methodMsgInfoHandleApiInsertMessage",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/f9;::Bb"
+  ],
+  [
+   "WeMessageApi:methodMsgInfoStorageInsertMessage",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/f9;::yb"
+  ],
+  [
+   "WeMessageApi:classChattingContext",
+   "OK",
+   "1 cand | Lgk5/d;::K"
+  ],
+  [
+   "WeMessageApi:methodChattingContextGetTalker",
+   "OK",
+   "1 cand | Lgk5/d;::x"
+  ],
+  [
+   "WeMessageApi:classChattingDataAdapter",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/adapter/k;::e1"
+  ],
+  [
+   "WeMessageApi:classTransformChattingComponent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/component/vo;::y"
+  ],
+  [
+   "WeMessageApi:methodGetIsTransformed",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMessageApi:methodQuoteCompose",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChatFooter;::V0"
+  ],
+  [
+   "WeMessageApi:classMvvmBase",
+   "WARN",
+   "类级命中但无单方法满足: ['Ljp0/o;']"
+  ],
+  [
+   "WeMessageApi:classImageTask",
+   "OK",
+   "1 cand | Lda0/g;::<init>"
+  ],
+  [
+   "WeMessageApi:classConfigLogic",
+   "OK",
+   "1 cand | Lb41/y1;::L"
+  ],
+  [
+   "WeMessageApi:classImageServiceImpl",
+   "OK",
+   "5 cand | Lha0/w;::kj; Lha0/w;::tj; Lha0/w;::uj"
+  ],
+  [
+   "WeMessageApi:classVoiceNameGen",
+   "OK",
+   "1 cand | Lv61/d1;::h"
+  ],
+  [
+   "WeMessageApi:classVfs",
+   "WARN",
+   "类级命中但无单方法满足: ['Lcom/tencent/mm/vfs/z6;']"
+  ],
+  [
+   "WeMessageApi:classPathUtil",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMessageApi:methodChattingDataAdapterOnBindViewHolder",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/adapter/k;::E0"
+  ],
+  [
+   "WeMessageApi:classVoiceLogic",
+   "OK",
+   "1 cand | Lv61/d1;::h"
+  ],
+  [
+   "WeMessageApi:methodSetVoice",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMessageApi:methodGetAmrFullPath",
+   "OK",
+   "1 cand | Lpv/p0;::ej"
+  ],
+  [
+   "WeMessageApi:methodStartRecvAndSend",
+   "OK",
+   "1 cand | Lyl/y0;::b"
+  ],
+  [
+   "WeMessageApi:classSceneVoiceService",
+   "WARN",
+   "类级命中但无单方法满足: ['Lv61/v0;']"
+  ],
+  [
+   "WeMessageApi:methodRunVoiceService",
+   "OK",
+   "1 cand | Lyl/y0;::e"
+  ],
+  [
+   "WeMessageApi:methodGetMsgInfoByTalkerAndSvrId",
+   "OK",
+   "3 cand | Lcom/tencent/mm/storage/f9;::O3; Lcom/tencent/mm/storage/f9;::bd; Lcom/tencent/mm/storage/f9;::u1"
+  ],
+  [
+   "WeMessageApi:classEmojiFileEncryptMgr",
+   "OK",
+   "1 cand | Lgr/a;::c"
+  ],
+  [
+   "WeMessageApi:methodLoadEmojiFile",
+   "SIG",
+   "串命中但签名不符: k;.f(Lcom/tencent/mm/storage/emotion/EmojiInfo;,Z,Lnr/q;)Lnr/j;"
+  ],
+  [
+   "WeMessageApi:classAppAttachAutoDownload",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/model/app/c0;::run"
+  ],
+  [
+   "WeMessageApi:methodToggleMessageSelection",
+   "OK",
+   "4 cand | Lcom/tencent/mm/ui/chatting/adapter/k;::k1; Lv51/c1;::a; Lqi0/a3;::qj"
+  ],
+  [
+   "WePaymentApi:ctorNetSceneTransferOperation",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/remittance/model/n0;::<init>"
+  ],
+  [
+   "WePaymentApi:classReceiveLuckyMoney",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/luckymoney/model/n6;::<init>"
+  ],
+  [
+   "WePaymentApi:classOpenLuckyMoney",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/luckymoney/model/h6;::<init>"
+  ],
+  [
+   "WePaymentApi:methodReceiveLuckyMoneyOnGYNetEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WePaymentApi:methodOpenLuckyMoneyOnGYNetEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeServiceApi:methodServiceManagerGetService",
+   "OK",
+   "1 cand | Lph5/n0;::c"
+  ],
+  [
+   "WeServiceApi:classEmojiFeatureService",
+   "OK",
+   "1 cand | Lcom/tencent/mm/feature/emoji/b0;::onAccountInitialized"
+  ],
+  [
+   "WeServiceApi:classStorageFeatureService",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "WeServiceApi:classChatroomService",
+   "OK",
+   "2 cand | Lp02/a;::b; Lp02/a;::c"
+  ],
+  [
+   "WeServiceApi:classImageInfoStorage",
+   "OK",
+   "1 cand | Ll51/l0;::N1"
+  ],
+  [
+   "WeServiceApi:methodDownloadImageServiceDownloadImage",
+   "OK",
+   "1 cand | Ll51/j;::b"
+  ],
+  [
+   "WeServiceApi:classImageFeatureService",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeServiceApi:methodApiManagerGetApi",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/manager/c;::a"
+  ],
+  [
+   "WeServiceApi:classVideoService",
+   "OK",
+   "1 cand | Ls61/o2;::onAccountReleased"
+  ],
+  [
+   "WeServiceApi:classEmojiMgrImpl",
+   "OK",
+   "1 cand | Lb72/h;::W"
+  ],
+  [
+   "WeServiceApi:classEmojiInfoStorage",
+   "OK",
+   "1 cand | Lgh5/l;::G2"
+  ],
+  [
+   "WeServiceApi:classEmojiStorageMgr",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/m5;::<init>"
+  ],
+  [
+   "WeServiceApi:methodSaveEmojiThumb",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/emotion/EmojiInfo;::l0"
+  ],
+  [
+   "WeTextStatusApi:classTextStatusRecord",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeTextStatusApi:methodLatestStatusByUsername",
+   "OK",
+   "2 cand | Lfq4/c;::b; Lfq4/c;::i"
+  ],
+  [
+   "WeTextStatusApi:methodTextStatusTopicInfo",
+   "OK",
+   "1 cand | Lsh0/j0;::a"
+  ],
+  [
+   "WeTextStatusApi:methodSetTextStatusIcon",
+   "OK",
+   "1 cand | Lor4/q;::V"
+  ],
+  [
+   "WeXmlParserApi:methodXmlParser",
+   "OK",
+   "1 cand | Lcom/tencent/mm/sdk/platformtools/fa;::d"
+  ],
+  [
+   "WeNetSceneApi:methodAddNetSceneToQueue",
+   "OK",
+   "1 cand | Lcom/tencent/mm/modelbase/r1;::h"
+  ],
+  [
+   "WePacketHelper:classProtoBase",
+   "SIG",
+   "串命中但签名不符: f;.op(I,[Ljava/lang/Object;)I"
+  ],
+  [
+   "WePacketHelper:classRawReq",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WePacketHelper:classGenericResp",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WePacketHelper:classConfigBuilder",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WePacketHelper:classNetScenePat",
+   "WARN",
+   "类级命中但无单方法满足: ['Lqv3/b;']"
+  ],
+  [
+   "WePacketHelper:classIOnSceneEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WePacketHelper:classCallbackIface",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WePacketHelper:methodGetNetQueue",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeTransferApi:classNetSceneTenpayRemittanceGen",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/remittance/model/r0;::<init>"
+  ],
+  [
+   "WePacketDispatcher:classOnGYNetEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeAlertDialogApi:classMmAlert",
+   "OK",
+   "1 cand | Lkj5/e1;::S"
+  ],
+  [
+   "WeChatInputBarMenuApi:methodSendMessage",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/p2;::onClick"
+  ],
+  [
+   "WeChatInputBarMenuApi:methodAppGridGetView",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/c;::getView"
+  ],
+  [
+   "WeChatMessageContextMenuApi:methodCreateMenu",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/o0;::a"
+  ],
+  [
+   "WeChatMessageContextMenuApi:methodSelectMenuItem",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/r0;::onMMMenuItemSelected"
+  ],
+  [
+   "WeChatMessageContextMenuApi:methodMultiSetButtonListener",
+   "OK",
+   "2 cand | Lcom/tencent/mm/ui/chatting/ChattingFooterMoreBtnBar;::b; Lcom/tencent/mm/ui/chatting/ToolsBar;::a"
+  ],
+  [
+   "WeChatMessageContextMenuApi:methodMultiRebuildButtons",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeChatMessageContextMenuApi:methodMultiUpdateSelection",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeChatMessageContextMenuApi:methodMultiGetSelectedMessages",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeChatMessageViewApi:methodChatItemOnBindView",
+   "OK",
+   "1 cand | Lxl5/g;::h"
+  ],
+  [
+   "WeChatMessageViewApi:methodChatItemOnViewRecycled",
+   "OK",
+   "1 cand | Lcom/tencent/mm/view/recyclerview/WxRecyclerAdapter;::Q0"
+  ],
+  [
+   "WeContactHeaderApi:bindHeader",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/profile/ui/NormalProfileHeaderPreference;::B"
+  ],
+  [
+   "WeConversationContextMenuApi:methodOnCreateMenu",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/s3;::onCreateContextMenu"
+  ],
+  [
+   "WeConversationContextMenuApi:methodOnItemSelected",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/q3;::onMMMenuItemSelected"
+  ],
+  [
+   "WeConversationListViewApi:methodLegacyGetView",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "WeConversationListViewApi:methodMvvmGetView",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeConversationListViewApi:methodListViewCheckEmptyFooter",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/ConversationListView;::h"
+  ],
+  [
+   "WeConversationListViewApi:fieldListViewActionBar",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/ConversationListView;::v"
+  ],
+  [
+   "WeConversationListViewApi:classConversationListHost",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeConversationListViewApi:classConversationRecyclerAdapter",
+   "OK",
+   "1 cand | Lpo5/u;::<init>"
+  ],
+  [
+   "WeHomeScreenPopupMenuApi:methodAddItem",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/HomeUI;::o"
+  ],
+  [
+   "WeHomeScreenPopupMenuApi:methodHandleItemClick",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/wg;::onItemClick"
+  ],
+  [
+   "WeHomeScreenPopupMenuApi:classMenuItemData",
+   "OK",
+   "1526 cand | Lcom/tencent/mm/ui/HomeUI$$h;::a; Lcom/tencent/mm/ui/TipUseDuplicateGroupUI;::onCreate; Lcom/tencent/mm/ui/chatting/adapter/l;::invoke"
+  ],
+  [
+   "WeHomeScreenPopupMenuApi:classMenuItemWrapper",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMainActivityBeautifyApi:methodDoOnCreate",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/MainTabUI;::d"
+  ],
+  [
+   "WeMainActivityBeautifyApi:methodShowPlusMenu",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:classSnsService",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/sns/model/h6;::m; Lcom/tencent/mm/plugin/sns/model/h6;::o"
+  ],
+  [
+   "WeMomentsApi:classImproveSnsInfo",
+   "OK",
+   "1 cand | Ljk4/p;::toString"
+  ],
+  [
+   "WeMomentsApi:classImproveInteractionLayout",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/improve/view/ImproveInteractionLayout;::<clinit>"
+  ],
+  [
+   "WeMomentsApi:fieldInteractionSnsInfo",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodSendLike",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodCancelLike",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodSendTextComment",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodSendCommentWithFlag",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodSetCommentContentText",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsInfoByLocalId",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/f2;::p2"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsInfoStorage",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsInfoBySnsId",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/sns/storage/f2;::L1; Lcom/tencent/mm/plugin/sns/storage/f2;::s4"
+  ],
+  [
+   "WeMomentsApi:classUploadPackHelper",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j8;::i"
+  ],
+  [
+   "WeMomentsApi:classSnsMediaObj",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/m2;::t1"
+  ],
+  [
+   "WeMomentsApi:ctorUploadPackHelper",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodCommit",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j8;::i"
+  ],
+  [
+   "WeMomentsApi:methodSetContentDes",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j8;::v"
+  ],
+  [
+   "WeMomentsApi:methodSetSdkId",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j8;::L"
+  ],
+  [
+   "WeMomentsApi:methodSetSdkAppName",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j8;::K"
+  ],
+  [
+   "WeMomentsApi:methodSetUploadList",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j8;::Y"
+  ],
+  [
+   "WeMomentsApi:methodAddImageMediaObjByPath",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j8;::a"
+  ],
+  [
+   "WeMomentsApi:methodAddSightObjectByPath",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j8;::f"
+  ],
+  [
+   "WeMomentsApi:classSnsUploadElement",
+   "OK",
+   "1 cand | Lmh4/w0;::<init>"
+  ],
+  [
+   "WeMomentsApi:ctorSnsUploadElement",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:classSnsUtil",
+   "WARN",
+   "类级命中但无单方法满足: ['Lmh4/z0;']"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsBigName",
+   "OK",
+   "1 cand | Lmh4/z0;::J"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsThumbName",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/webview/ui/tools/jsapi/h1;::M; Lmh4/z0;::U"
+  ],
+  [
+   "WeMomentsApi:classSnsPathHelper",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j6;::c"
+  ],
+  [
+   "WeMomentsApi:methodGetMediaFilePath",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j6;::d"
+  ],
+  [
+   "WeMomentsApi:classSnsVideoLogic",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j7;::p"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsVideoPath",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/sns/model/j7;::p; Lci4/k;::n"
+  ],
+  [
+   "WeMomentsApi:methodGenCdnMediaId",
+   "SIG",
+   "串命中但签名不符: j7;.c(I,Lpc5/jp4;)Ljava/lang/String;"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsVideoFullPath",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j7;::o"
+  ],
+  [
+   "WeMomentsApi:methodIsSnsVideoDownloadFinished",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j7;::w"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsVideoThumbImagePath",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j7;::q"
+  ],
+  [
+   "WeMomentsApi:classSnsCore",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/p4;::Jj"
+  ],
+  [
+   "WeMomentsApi:methodGetAccSnsPath",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/p4;::ej"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsVideoService",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/p4;::Tj"
+  ],
+  [
+   "WeMomentsApi:methodDownloadVideo",
+   "SIG",
+   "串命中但签名不符: t7;.m(Lpc5/jp4;,I,Ljava/lang/String;,Z,Z,I,Ljava/lang/String;)Z"
+  ],
+  [
+   "WeMomentsApi:classSnsDownloadManager",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/n0;::b"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsDownManager",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/p4;::Gj"
+  ],
+  [
+   "WeMomentsApi:methodAddDownLoadSns",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/n0;::d"
+  ],
+  [
+   "WeMomentsApi:classSnsSourceScene",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/r7;::<clinit>"
+  ],
+  [
+   "WeMomentsApi:classXs4",
+   "OK",
+   "1 cand | Lpc5/hz4;::<init>"
+  ],
+  [
+   "WeMomentsApi:methodSerializeMusicShareXml",
+   "OK",
+   "1 cand | La53/pd;::a"
+  ],
+  [
+   "WeMomentsApi:methodSerializeFinderFeed",
+   "OK",
+   "1 cand | La53/t5;::f"
+  ],
+  [
+   "WeMomentsApi:methodExportVideoToAlbum",
+   "OK",
+   "1 cand | Lcom/tencent/mm/platformtools/ExportFileUtil;::g"
+  ],
+  [
+   "WeMomentsApi:methodExportImageToAlbum",
+   "OK",
+   "1 cand | Lcom/tencent/mm/platformtools/ExportFileUtil;::b"
+  ],
+  [
+   "WeMomentsApi:classGalleryEntryUi",
+   "WARN",
+   "类级命中但无单方法满足: ['Lcom/tencent/mm/plugin/gallery/ui/GalleryEntryUI;']"
+  ],
+  [
+   "WeMomentsApi:classSnsUploadUi",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/SnsUploadUI;::x7"
+  ],
+  [
+   "WeMomentsApi:classSnsUiAction",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/SnsUIAction;::l"
+  ],
+  [
+   "WeMomentsApi:methodSnsUiActionOnActivityResult",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/SnsUIAction;::l"
+  ],
+  [
+   "WeMomentsApi:methodSnsUploadOnCreate",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/SnsUploadUI;::onCreate"
+  ],
+  [
+   "WeMomentsApi:classGalleryLivePhotoMediaItem",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodRefreshTimeline",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "WeMomentsContextMenuApi:methodOnCreateMenu",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/listener/h1;::onCreateContextMenu"
+  ],
+  [
+   "WeMomentsContextMenuApi:methodOnItemSelected",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/listener/c;::onMMMenuItemSelected"
+  ],
+  [
+   "WeMomentsContextMenuApi:methodImproveOnItemSelectedRegister2",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "WeMomentsContextMenuApi:methodImproveOnItemSelectedRegister3",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "WeMomentsContextMenuApi:methodImproveMultiPhotoOnItemSelected",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "WeMomentsContextMenuApi:methodSnsInfoStorage",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/f2;::u2"
+  ],
+  [
+   "WeSettingsInjector:classSettingItemClassesProvider",
+   "OK",
+   "1 cand | Lq34/f;::<init>"
+  ],
+  [
+   "WeSettingsInjector:classBaseSettingItem",
+   "WARN",
+   "类级命中但无单方法满足: ['Lja4/f;', 'Lcom/tencent/mm/plugin/setting/ui/setting_new/settings/SettingGroupHelpItem;']"
+  ],
+  [
+   "WeSettingsInjector:classBaseSettingSwitchItem",
+   "WARN",
+   "类级命中但无单方法满足: ['Lja4/g;', 'Lcom/tencent/mm/plugin/setting/ui/setting_new/settings/privacy_permission/SettingActivityItemWechatInfo;']"
+  ],
+  [
+   "WeSettingsInjector:classSettingLocation",
+   "OK",
+   "1 cand | Lr94/u;::toString"
+  ],
+  [
+   "WeSettingsInjector:methodSettingGroupAccountInfoGetStringId",
+   "OK",
+   "7 cand | Lb00/a1;::invoke; Lb00/z0;::invoke; Luc5/k;::onClick"
+  ],
+  [
+   "WeSettingsInjector:methodSettingGroupAccountInfoReturns1",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeSettingsInjector:methodSettingGroupPersonalInfoGetGroupNameResId",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeSettingsInjector:methodResourceHelperGetStringById",
+   "OK",
+   "1 cand | Lke5/a;::r"
+  ],
+  [
+   "WeSettingsInjector:methodPluginHelperLaunchIntent",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeSettingsInjector:classIntentAction",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeShortVideosShareMenuApi:methodCreateMenu1",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/finder/feed/iz;::onCreateMMMenu"
+  ],
+  [
+   "WeShortVideosShareMenuApi:methodOnSelectMenuItem1",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/finder/feed/uz;::onMMMenuItemSelected"
+  ],
+  [
+   "WeShortVideosShareMenuApi:methodCreateMenu2",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/finder/feed/c0;::n"
+  ],
+  [
+   "WeShortVideosShareMenuApi:methodOnSelectMenuItem2",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/finder/feed/c0;::s"
+  ],
+  [
+   "WeShortVideosShareMenuApi:methodCreateMenu3",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/finder/feed/jr;::onCreateMMMenu"
+  ],
+  [
+   "WeShortVideosShareMenuApi:methodOnSelectMenuItem3",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/finder/feed/qr;::onMMMenuItemSelected"
+  ],
+  [
+   "WeWebViewApi:xwebOnPageFinished",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeWebViewApi:androidOnPageFinished",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "ApplyDialogBackgroundBlur:classMmAlertDialog",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/widget/dialog/j0;::dismiss"
+  ],
+  [
+   "ApplyDialogBackgroundBlur:classMmProgressDialog",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/widget/dialog/u3;::f"
+  ],
+  [
+   "ApplyDialogBackgroundBlur:classMmQuickDialog",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "CenterProfileCard:methodBindAccountInfo",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisableChatBackgroundDimming:methodSetChatBackground",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/component/v2;::y0"
+  ],
+  [
+   "HideMeTabPageItems:methodOnViewCreated",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideOtherDevicesBanner:methodSetOtherOnlineBannerVisibility",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/banner/l0;::k"
+  ],
+  [
+   "ReplaceNavigationBar:methodRecentPageHideAnimationStart",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "ReplaceNavigationBar:methodRecentPageClose",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/taskbar/ui/b0;::n"
+  ],
+  [
+   "ReplaceNavigationBar:methodUpdateTabUnread",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/LauncherUIBottomTabView;::k"
+  ],
+  [
+   "ReplaceNavigationBar:methodChangeTab",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/MainTabUI;::a"
+  ],
+  [
+   "ReplaceNavigationBar:methodUpdateFriendTabUnread",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/LauncherUIBottomTabView;::j"
+  ],
+  [
+   "ReplaceNavigationBar:methodShowFriendPoint",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/LauncherUIBottomTabView;::f"
+  ],
+  [
+   "ReplaceNavigationBar:methodUpdateContactTabUnread",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/LauncherUIBottomTabView;::i"
+  ],
+  [
+   "UnifiedBeautify:methodInitImageView",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HomeSidePanel:classWalletCache",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HomeSidePanel:classWalletPayPlugin",
+   "OK",
+   "6 cand | Lcom/tencent/mm/plugin/wxpay/f;::run; Lcom/tencent/mm/plugin/wxpay/PluginWxPay$2;::callback; Lcom/tencent/mm/plugin/wxpay/g;::onAccountInitialized"
+  ],
+  [
+   "HomeSidePanel:methodWalletCacheRead",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HomeSidePanel:methodWalletCacheWrite",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "AntiMessageRecall:methodRevokeMsgSceneInit",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "AntiMessageRecall:methodRevokeMsgSceneEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "AntiReadReceipts:methodLoadFinderImage",
+   "OK",
+   "1 cand | Lhg2/l;::h"
+  ],
+  [
+   "AntiSecMsg:methodRawSfnCheck",
+   "OK",
+   "2 cand | Lb41/ma;::C; Lcom/tencent/mm/ui/chatting/a4;::b"
+  ],
+  [
+   "AntiSecMsg:methodFullSecCheck",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "AutoEnableSendAsMediaGroup:methodInitSendAsMediaGroupingViews",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/gallery/ui/AlbumPreviewUI;::initView"
+  ],
+  [
+   "AutoEnableSendAsMediaGroup:methodUpdateSendAsMediaGroupViews",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/gallery/ui/ImagePreviewUI;::d8; Lcom/tencent/mm/plugin/gallery/ui/AlbumPreviewUI;::y8"
+  ],
+  [
+   "AutoEnableSendAsMediaGroup:sendAsMediaGroupField",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/gallery/ui/ImagePreviewUI;::d8; Lcom/tencent/mm/plugin/gallery/ui/AlbumPreviewUI;::y8"
+  ],
+  [
+   "AutoEnableSendAsMediaGroup:sendAsMediaGroupCheckBoxField",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "BlockAbnormalSizeStickers:ctorMmWxgfDrawable",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/gif/u;::<init>"
+  ],
+  [
+   "BlockAtAllNotifications:methodDealNotify",
+   "OK",
+   "1 cand | Lcom/tencent/mm/booter/notification/x;::d"
+  ],
+  [
+   "BlockAtAllNotifications:methodNotifyForLightPush",
+   "OK",
+   "1 cand | Lcom/tencent/mm/booter/notification/e0;::f"
+  ],
+  [
+   "BypassRiskFileBlocking:methodRiskFileFlag",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "ChatFooterHooks:methodInitSmileyBtn",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChatFooter;::B0"
+  ],
+  [
+   "ChatToolbar:methodAppPanelInitAppGrid",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/AppPanel;::r"
+  ],
+  [
+   "ChatToolbar:methodAppPanelOnMeasure",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/g;::a"
+  ],
+  [
+   "ConversationAggregation:methodConversationStorageQueryByParent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/l4;::s"
+  ],
+  [
+   "ConversationAggregation:methodSelectConversationDoClickUser",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/transmit/SelectConversationUI;::W7"
+  ],
+  [
+   "ConversationAggregation:methodMvvmMainListItemClick",
+   "OK",
+   "1 cand | Lsr5/u2;::k"
+  ],
+  [
+   "ConversationAggregation:methodMvvmSearchItemClick",
+   "SIG",
+   "串命中但签名不符: w4;.k(Landroid/view/View;,Lvv5/c;,I)V"
+  ],
+  [
+   "ConversationAggregation:methodShowPopupMenu",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "ConversationGrouping:methodOnTabCreate",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/MainUI;::w0"
+  ],
+  [
+   "CustomChatInputBarPlaceholderText:methodChatFooterCanSend",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChatFooter;::L"
+  ],
+  [
+   "DisableMessageCollapsing:methodFoldMsg",
+   "OK",
+   "4 cand | Lcom/tencent/mm/ui/chatting/viewitems/b0;::r; Lb41/fb;::j0; Lb41/ma;::J"
+  ],
+  [
+   "DisablePat:methodAvatarDoubleClick",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/f6;::a"
+  ],
+  [
+   "DisablePinnedChatsCollapsing:methodAddCollapseChatItem",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/t5;::N"
+  ],
+  [
+   "DisablePinnedChatsCollapsing:methodIfShouldAddCollapseChatItem",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/t5;::H"
+  ],
+  [
+   "DisablePinnedChatsCollapsing:methodRecyclerShouldShowFoldItem",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisplayGroupMemberRoles:methodGetChatroomData",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/z2;::q0"
+  ],
+  [
+   "EmojiGameControl:methodRandom",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "EmojiGameControl:methodPanelClick",
+   "OK",
+   "1 cand | Lvr/p;::a"
+  ],
+  [
+   "FakeVoiceDuration:methodVoiceRecorderGetLength",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "FloatingChatFooter:methodRefreshBottomHeight",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChatFooter;::C1"
+  ],
+  [
+   "FloatingChatFooter:methodSwitchPanel",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChatFooter;::s2"
+  ],
+  [
+   "FloatingChatFooter:methodScrollContentTo",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChattingScrollLayout;::b"
+  ],
+  [
+   "FloatingChatFooter:methodConfigPanel",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChatFooter;::Q"
+  ],
+  [
+   "FloatingChatFooter:methodEnterKeyboardState",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChatFooter;::n2"
+  ],
+  [
+   "FloatingChatFooter:methodUpdateFullScreenEditHeight",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/b9;::v"
+  ],
+  [
+   "FloatingChatFooter:methodDetermineExtent",
+   "OK",
+   "1 cand | Llv5/f0;::b"
+  ],
+  [
+   "FloatingChatHeader:methodTipsExpandAnimationUpdate",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "FloatingChatHeader:methodTipsFoldAnimationUpdate",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "MarkdownRendering:classItemFactory",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/kt;::<init>"
+  ],
+  [
+   "MarkdownRendering:methodMarkdownPreprocess",
+   "OK",
+   "1 cand | Lkn5/z8;::k0"
+  ],
+  [
+   "MarkdownRendering:classMsgInfoWrapper",
+   "WARN",
+   "类级命中但无单方法满足: ['Lam5/d;']"
+  ],
+  [
+   "MessageEntranceAnimation:methodChattingAdapterGetItem",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "MonitorGroupMemberOperations:methodHandleSpanClick",
+   "OK",
+   "1 cand | Lcom/tencent/mm/app/plugin/URISpanHandlerSet$LuckyMoneyUriSpanHandler;::d"
+  ],
+  [
+   "QuickBackToBottom:methodComponentInit",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/component/hh;::a"
+  ],
+  [
+   "QuickBackToBottom:methodGetMsgCount",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/f9;::I9"
+  ],
+  [
+   "QuickBackToBottom:methodLocationByMsgId",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/component/hh;::u0"
+  ],
+  [
+   "QuickBackToBottom:methodSetShowHistoryMsgTipId",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/adapter/k;::j1"
+  ],
+  [
+   "QuickRemoveQuote:methodSupportAutoCompleteOnKey",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/fg;::onKey"
+  ],
+  [
+   "QuickRemoveQuote:methodShowMsgQuoteContainer",
+   "OK",
+   "28 cand | Lcj2/l1;::e; Lcom/tencent/maas/MJMaasCore$RenderingParams;::<init>; Lr13/f;::B"
+  ],
+  [
+   "QuotedMessageDirectJump:methodClickEvent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/pc;::c"
+  ],
+  [
+   "QuotedMessageDirectJump:methodClickToPositionEvent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/pc;::e"
+  ],
+  [
+   "QuotedMessageDirectJump:methodGetQuoteMessageInfo",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/pc;::b"
+  ],
+  [
+   "QuotedMessageDirectJump:classEnumQuoteJumpToPositionSource",
+   "OK",
+   "1 cand | Lp00/q0;::<clinit>"
+  ],
+  [
+   "RedirectDownloadPath:methodDownloadFile",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RedirectDownloadPath:methodInitDownloadAttach",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RedirectDownloadPath:methodInsertDownloadAttach",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodGetCustomEmojiMaxSize",
+   "OK",
+   "1 cand | Lqr/z;::a"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodComputeEmojiStorageState",
+   "OK",
+   "1 cand | Lqr/v;::a"
+  ],
+  [
+   "RemoveCustomStickersLimit:classMmkv",
+   "OK",
+   "1 cand | Lcom/tencent/mm/sdk/platformtools/r4;::N"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodGetMmkv",
+   "OK",
+   "1 cand | Lcom/tencent/mm/sdk/platformtools/r4;::N"
+  ],
+  [
+   "RemoveCustomStickersLimit:classCgiBack",
+   "OK",
+   "1 cand | Lcom/tencent/mm/modelbase/f;::toString"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodCreateCgiBack",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodAddEmojiOnSceneEnd",
+   "OK",
+   "1 cand | Lbs/f;::call"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodNetSceneBackupEmojiOperateOnGYNetEnd",
+   "OK",
+   "1 cand | Lc72/g;::onGYNetEnd"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodChattingUiEmoji",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/component/rb;::u0"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodConditionallyShowDialog",
+   "OK",
+   "1 cand | Lcom/tencent/mm/feature/emoji/g4;::bj"
+  ],
+  [
+   "RemoveMessageSelectionLimit:methodGetSelectedMessageCount",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveMessageSelectionLimit:classChatItemQuickSelect",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/component/a1;::B0"
+  ],
+  [
+   "RemoveMessageSelectionLimit:methodSetQuickSelectViewEnabled1",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveMessageSelectionLimit:methodSetQuickSelectViewEnabled2",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "SendSecMsg:methodMergeSecNode",
+   "OK",
+   "1 cand | Lb41/ma;::P"
+  ],
+  [
+   "SuperConversationPinning:methodSqliteWrapperRawQuery",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "SuperConversationPinning:methodSqliteWrapperQuery",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "SuperConversationPinning:classConversation",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/k4;::z0"
+  ],
+  [
+   "SuperConversationPinning:classMvvmConversationAdapter",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "SwipeConversationOperations:classConversationAdapter",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "SwipeConversationOperations:classMvvmConversationAdapter",
+   "OK",
+   "1 cand | Ljo5/y0;::<init>"
+  ],
+  [
+   "SwipeMessageOperations:classChattingItemContainer",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/jh;::<init>"
+  ],
+  [
+   "SwipeMessageOperations:methodChatListOnTouch",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/a9;::onTouch"
+  ],
+  [
+   "SwipeMessageOperations:classChattingUiFootComponent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/component/xc;::onNotifyChange"
+  ],
+  [
+   "SwipeMessageOperations:methodGetMsgInfo",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/ps;::b"
+  ],
+  [
+   "VoiceMessagePlaybackOptimization:classAutoPlay",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/x0;::t1"
+  ],
+  [
+   "VoiceMessagePlaybackOptimization:methodSensorCallback",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/x0;::t1"
+  ],
+  [
+   "VoiceMessagePlaybackOptimization:methodSwitchTask",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "VoiceMessagePlaybackOptimization:methodSetSpeakerOn",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/x0;::G"
+  ],
+  [
+   "VoiceMessagePlaybackOptimization:methodSwitchSpeaker",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/x0;::K"
+  ],
+  [
+   "MentionMembers:methodMergeMsgSourceNode",
+   "OK",
+   "1 cand | Lb41/ma;::O"
+  ],
+  [
+   "AutoAcceptFriendRequests:methodVerifyAccept",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/model/p3;::<init>"
+  ],
+  [
+   "AutoAcceptFriendRequests:ctorVerifyUserAccept",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/model/p3;::<init>"
+  ],
+  [
+   "AutoAcceptFriendRequests:methodVerifyOkClick",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "AutoAddNearbyFriends:methodCreateMenu",
+   "OK",
+   "1 cand | Lgw2/z;::onCreateMMMenu"
+  ],
+  [
+   "AutoAddNearbyFriends:methodMenuOnClick",
+   "OK",
+   "1 cand | Lgw2/a0;::onMMMenuItemSelected"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodNotificationAvatar",
+   "OK",
+   "1 cand | Lvm/z;::b"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodDesktopShortcut",
+   "OK",
+   "1 cand | Lsu1/c;::f"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodAddressLayout",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodMvvmLoadAvatar1",
+   "OK",
+   "1 cand | Lcs1/s;::dj"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodMvvmLoadAvatar2",
+   "OK",
+   "2 cand | Lcs1/s;::cj; Lcs1/s;::ej"
+  ],
+  [
+   "CustomLocalFriendAvatars:classAvatarDrawable",
+   "WARN",
+   "类级命中但无单方法满足: ['Lcom/tencent/mm/feature/avatar/w;']"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodPluginsdkLoadAvatar",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/u;::a"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodHdGallerySetUsername",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodRoundBitmap",
+   "SIG",
+   "串命中但签名不符: x;.s0(Landroid/graphics/Bitmap;,Z,F,Z,[I)Landroid/graphics/Bitmap;"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodConversationAvatar",
+   "WARN",
+   "类级命中但无单方法满足: ['Lcom/tencent/mm/pluginsdk/ui/u;']"
+  ],
+  [
+   "RoundAvatars:ctorAvatarCreate",
+   "OK",
+   "2 cand | Lds1/e;::<init>; Lds1/e;::c"
+  ],
+  [
+   "SplitGroupCall:methodEnterTalkRoom",
+   "OK",
+   "1 cand | Lqo4/f0;::h"
+  ],
+  [
+   "SplitGroupCall:methodExitTalkRoom",
+   "OK",
+   "1 cand | Lqo4/f0;::i"
+  ],
+  [
+   "SplitGroupCall:methodGetTalkRoomServer",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "SplitGroupCall:fieldCurrentTalkRoom",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideContacts:methodSqliteWrapperRawQuery",
+   "SIG",
+   "串命中但签名不符: b0;.A(Ljava/lang/String;,Ljava/lang/String;)Z"
+  ],
+  [
+   "HideContacts:methodAddressMvvmListPreprocessList",
+   "OK",
+   "23 cand | Lcom/tencent/mm/plugin/label/ui/searchContact/ContactDataItemList;::h; Lcom/tencent/mm/plugin/textstatus/ui/bf;::invoke; Lcom/tencent/mm/ui/mvvm/list/SelectContactMvvmList;::h"
+  ],
+  [
+   "HideContacts:methodAtSomeoneMvvmListPreprocessList",
+   "OK",
+   "23 cand | Lcom/tencent/mm/plugin/label/ui/searchContact/ContactDataItemList;::h; Lcom/tencent/mm/plugin/textstatus/ui/bf;::invoke; Lcom/tencent/mm/ui/mvvm/list/SelectContactMvvmList;::h"
+  ],
+  [
+   "HideContacts:methodSeeRoomMemberSetMemberList",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideContacts:methodSelectMemberUiGetMemberList",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideContacts:methodFavoriteAdapterSetDataList",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/fav/ui/adapter/c;::r"
+  ],
+  [
+   "HideContacts:methodFinderLikeDrawerRefresh",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/finder/feed/nd;::call"
+  ],
+  [
+   "HideContacts:methodFinderLikeDrawerLoadMore",
+   "WARN",
+   "类级命中但无单方法满足: ['Lcom/tencent/mm/plugin/finder/feed/cd;', 'Lcom/tencent/mm/plugin/finder/feed/y3;']"
+  ],
+  [
+   "HideContacts:methodFtsSearchChatroomMemberTask",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideContacts:methodFtsSearchCommonChatroomUserTask",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideContacts:methodLabelUserNamesById",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/g4;::w3"
+  ],
+  [
+   "HideContacts:classSearchResultAdapter",
+   "OK",
+   "1 cand | Llt5/u;::getView"
+  ],
+  [
+   "HideContacts:classSearchConversationAdapter",
+   "WARN",
+   "类级命中但无单方法满足: ['Llt5/b;', 'Llt5/e;']"
+  ],
+  [
+   "HideContacts:methodNormalContactCount",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/j4;::O"
+  ],
+  [
+   "HideContacts:methodPatMsgInsert",
+   "OK",
+   "1 cand | Lnv3/l;::nj"
+  ],
+  [
+   "HideContacts:methodSnsInfoToSnsStruct",
+   "OK",
+   "1 cand | Lmh4/z0;::D0"
+  ],
+  [
+   "HideContacts:methodSnsSyncUpdateRedDotCache",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/f3;::H"
+  ],
+  [
+   "HideContacts:methodVoipMpLaunchIncomingCard",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/voipmp/platform/ZIDL_ibmKH7hbMB;::ZIDL_FBV"
+  ],
+  [
+   "HideContacts:methodVoipMpLaunchBanner",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideContacts:methodVoipMpReject",
+   "OK",
+   "1 cand | Lsw5/f3;::Va"
+  ],
+  [
+   "HideContacts:methodVoipMpStartRing",
+   "OK",
+   "1 cand | Lay5/e;::a"
+  ],
+  [
+   "HideContacts:methodVoipMpStartFgs",
+   "OK",
+   "1 cand | Lkx5/b;::d"
+  ],
+  [
+   "HideContacts:methodVoipMpInsertMsg",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "HideContacts:methodMultiTalkOnInvite",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "HideContacts:methodExitMultiTalk",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "HideContacts:methodVoipShowFloatingCard",
+   "OK",
+   "2 cand | Lby4/y;::b; Lby4/y;::p"
+  ],
+  [
+   "HideContacts:methodVoipShowFinishCard",
+   "OK",
+   "1 cand | Lby4/y;::r"
+  ],
+  [
+   "HideContacts:methodVoipAcceptIncomingCall",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/voip/model/n;::p"
+  ],
+  [
+   "HideContacts:methodVoipStartAcceptVoip",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/voip/model/c0;::C"
+  ],
+  [
+   "HideContacts:methodVoipServiceExSetInviteContent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/voip/model/d3;::p"
+  ],
+  [
+   "HideContacts:methodVoipServiceExReject",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/voip/model/d3;::m"
+  ],
+  [
+   "HideContacts:methodVoipBubbleHandle",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/voip/model/j0;::j"
+  ],
+  [
+   "HideContacts:methodVoipLegacyInsertMsg",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideContactsNotifications:methodDealNotify",
+   "OK",
+   "1 cand | Lcom/tencent/mm/booter/notification/x;::d"
+  ],
+  [
+   "HideContactsNotifications:methodNotifyForLightPush",
+   "OK",
+   "1 cand | Lcom/tencent/mm/booter/notification/e0;::f"
+  ],
+  [
+   "CopyWeChatDebugInfo:methodOnClick",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/setting/ui/setting/b5;::onClick"
+  ],
+  [
+   "LaunchInternalUrls:methodOpenUrl",
+   "OK",
+   "1 cand | Lcom/tencent/mm/app/plugin/j;::d"
+  ],
+  [
+   "RemoveEmbeddedAds:ctorNetSceneJSOperateWxData",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveEmbeddedAds:methodBaseTransferRequestOnLoad",
+   "OK",
+   "1 cand | Lix1/d;::b"
+  ],
+  [
+   "RemoveMenuLimits:methodGetMenuItemVisibility1",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveMenuLimits:methodGetMenuItemVisibility2",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveSplashAds:methodIsAdContact",
+   "OK",
+   "1 cand | Llc1/j;::a"
+  ],
+  [
+   "RemoveSplashAds:methodCheckCanShowAd",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/appbrand/d7;::K2"
+  ],
+  [
+   "RemoveSplashAds:methodAdDataCallback",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/appbrand/jsapi/auth/q0;::a"
+  ],
+  [
+   "RemoveSplashAds:methodSendShouldShowAd",
+   "OK",
+   "1 cand | Llc1/b0;::l"
+  ],
+  [
+   "RemoveSplashAds:methodShowSplashAd",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/appbrand/ad/jsapi/u;::A"
+  ],
+  [
+   "SkipRewardedAds:methodInjectLibScript",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/appbrand/utils/d3;::h"
+  ],
+  [
+   "SkipRewardedAds:methodPkgReaderH0",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "SkipRewardedAds:methodAssetReaderH0",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "SkipSplash:methodShowSplash",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/appbrand/AppBrandRuntime;::c2"
+  ],
+  [
+   "SpoofHostVersion:ctorCgiLaunchWxaAppFunc1122",
+   "OK",
+   "1 cand | Lil1/d;::<init>"
+  ],
+  [
+   "AlwaysShowInteractionEntry:methodShowNotifyBar",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/improve/component/header/s0;::invokeSuspend"
+  ],
+  [
+   "AlwaysShowInteractionEntry:methodHideNotifyBar",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/improve/component/header/v0;::invokeSuspend"
+  ],
+  [
+   "AlwaysShowInteractionEntry:methodGetNotifyLayout",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/improve/component/header/ImproveHeaderUIC;::access$getMsgNotifyLayout"
+  ],
+  [
+   "AlwaysShowInteractionEntry:methodGetNotifyContent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/improve/component/header/ImproveHeaderUIC;::access$getMsgNotifyContent"
+  ],
+  [
+   "AlwaysShowInteractionEntry:methodGetNotifyImg",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/improve/component/header/ImproveHeaderUIC;::access$getMsgNotifyImg"
+  ],
+  [
+   "AlwaysShowInteractionEntry:methodGotoNotifyMsgUI",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/improve/component/header/ImproveHeaderUIC;::gotoNotifyMsgUI"
+  ],
+  [
+   "AntiMomentCommentsDelete:methodSnsSqliteDbExecSql1",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/sns/storage/p2;::A; Lcom/tencent/mm/plugin/sns/storage/p2;::H"
+  ],
+  [
+   "AntiMomentCommentsDelete:methodSnsSqliteDbExecSql2",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/sns/storage/p2;::A; Lcom/tencent/mm/plugin/sns/storage/p2;::H"
+  ],
+  [
+   "AntiMomentCommentsDelete:methodSnsCommentStorageDeleteComment",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/w1;::t1"
+  ],
+  [
+   "AntiMomentCommentsDelete:methodSnsCommentStorageDeleteCommentBySnsId",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/w1;::n1"
+  ],
+  [
+   "AntiMomentCommentsDelete:methodSnsCommentSetCommentDelFlag",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/v1;::p0"
+  ],
+  [
+   "AntiMomentCommentsDelete:methodSnsCommentConvertFromCursor",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/v1;::convertFrom"
+  ],
+  [
+   "AutoRefresh:methodGetSnsCore",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/p4;::jj"
+  ],
+  [
+   "AutoRefresh:methodDoFpList",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/h6;::e"
+  ],
+  [
+   "AutoRefresh:ctorTimelineRequest",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "AutoRefresh:methodHandleNormalResponse",
+   "SIG",
+   "串命中但签名不符: l3;.J(I,I,Ljava/lang/String;,Lpc5/ni6;)V"
+  ],
+  [
+   "AutoRefresh:methodTimelineResponseEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "CustomSourceApp:methodSnsUploadUIInitView",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/SnsUploadUI;::x7"
+  ],
+  [
+   "DisableVideosAutoPlay:methodCheckAutoPlay",
+   "OK",
+   "1 cand | Lvl4/e;::a"
+  ],
+  [
+   "DisableVideosAutoPlay:methodImproveAutoPlayInvoke",
+   "OK",
+   "1 cand | Lmk4/b;::invoke"
+  ],
+  [
+   "DisplayDetails:fieldSnsId",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisplayDetails:fieldUserName",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisplayDetails:fieldCreateTime",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisplayDetails:fieldType",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisplayDetails:methodGetTimeString",
+   "OK",
+   "1 cand | Ljk4/p;::f1"
+  ],
+  [
+   "NoCloseVideoPlayerOnClick:methodVideoOnTouchListenerOnTouch",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/wo;::onTouch"
+  ],
+  [
+   "NoCompressUploadedImages:methodCreatePic",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/m2;::K1"
+  ],
+  [
+   "NoCompressUploadedImages:methodConvertImg2WxamWithoutZip",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/m2;::t1"
+  ],
+  [
+   "OpenDetailsOnItemClick:classImproveTimelineItem",
+   "OK",
+   "5 cand | Lgk4/f1;::J; Lgk4/f1;::K; Lgk4/f1;::e"
+  ],
+  [
+   "OpenDetailsOnItemClick:methodItemClickListenerOnClick",
+   "OK",
+   "1 cand | Lvv5/f1;::onClick"
+  ],
+  [
+   "OpenDetailsOnItemClick:methodGetLocalIdString",
+   "OK",
+   "1 cand | Ljk4/p;::V0"
+  ],
+  [
+   "CustomConversationNotifications:methodDealNotify",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "NotificationsEvolved:methodDealNotify",
+   "OK",
+   "1 cand | Lcom/tencent/mm/booter/notification/x;::d"
+  ],
+  [
+   "NotificationsEvolved:methodLoadNotificationAvatar",
+   "OK",
+   "1 cand | Lvm/z;::b"
+  ],
+  [
+   "AutoOpenRedPackets:classReceiveLuckyMoneyUnion",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/luckymoney/model/o6;::<init>"
+  ],
+  [
+   "AutoOpenRedPackets:classOpenLuckyMoneyUnion",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/luckymoney/model/i6;::<init>"
+  ],
+  [
+   "AutoOpenRedPackets:classLuckyMoneyNotHookReceiveUI",
+   "OK",
+   "1 cand | Lk32/c;::<clinit>"
+  ],
+  [
+   "AutoOpenRedPackets:methodReceiveUnionOnGYNetEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "AutoOpenRedPackets:methodOpenUnionOnGYNetEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisplayRedPacketDetails:methodOnBindListView",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/luckymoney/ui/t3;::h"
+  ],
+  [
+   "DisplayRedPacketDetails:classNetSceneLuckyMoneyDetail",
+   "WARN",
+   "类级命中但无单方法满足: ['Lcom/tencent/mm/plugin/luckymoney/model/x5;']"
+  ],
+  [
+   "ModifyWalletBalanceDisplay:tickerSetTextAnimated",
+   "OK",
+   "1 cand | Lcom/robinhood/ticker/TickerView;::d"
+  ],
+  [
+   "RemoveSignatureLimits:methodTextWatcherAfterTextChanged",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveSignatureLimits:methodConfirmButtonOnClickListenerOnClick",
+   "SIG",
+   "串命中但签名不符: l1;.onMenuItemClick(Landroid/view/MenuItem;)Z"
+  ],
+  [
+   "RemoveTextStatusLengthLimit:methodStatusTextChanged",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/textstatus/ui/k6;::afterTextChanged"
+  ],
+  [
+   "UploadTransparentAvatars:classMediaTailor",
+   "OK",
+   "1 cand | Lg93/f;::c"
+  ],
+  [
+   "JavaScriptingHook:methodPayMsg",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/collect/ui/WalletCollectQrCodeUI;::y0"
+  ],
+  [
+   "RemoveCommentAds:methodBindAdComment",
+   "OK",
+   "1 cand | Lah2/v;::h"
+  ],
+  [
+   "RemoveCommentAds:methodBindOldComment",
+   "SIG",
+   "串命中但签名不符: w4;.S(Lvv5/s0;,Landroid/view/View;,Landroid/view/View;,Llu2/b1;,Lcom/tencent/mm/protocal/protobuf/FinderJumpInfo;,Ljava/lang/String;)V"
+  ],
+  [
+   "AutoLikeSportsRank:ctorSportsRankLike",
+   "OK",
+   "1 cand | Ls82/o;::<init>"
+  ],
+  [
+   "CustomDpi:methodGetDisplayMetrics",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisableLowAvailableStorageDetection:methodSplashActivitySplashFinished",
+   "OK",
+   "1 cand | Lcom/tencent/mm/splash/SplashActivity;::W6"
+  ],
+  [
+   "DisableLowAvailableStorageDetection:classStaticValuesHolder",
+   "OK",
+   "1 cand | Lqf5/d1;::<clinit>"
+  ],
+  [
+   "DisableResumeWatchingToast:methodShowRecoveryToast",
+   "OK",
+   "1 cand | Ll84/a;::invoke"
+  ],
+  [
+   "DisableShareScreenshotToast:methodDisplayToast",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/feature/api/screenshot/y0;::rj"
+  ],
+  [
+   "DisableWebViewSafetyWarnings:methodGetIsInterceptEnabled",
+   "OK",
+   "1 cand | Lq45/b;::c"
+  ],
+  [
+   "DisableWebViewSafetyWarnings:methodGetIsUrlSafe",
+   "OK",
+   "38 cand | Ldi5/c;::a; Llr3/d;::b; Lsj1/a;::<init>"
+  ],
+  [
+   "EnableWebViewFeatures:methodInitWebViewFeatures",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/webview/ui/tools/WebViewUI;::q8"
+  ],
+  [
+   "FakeLocation:methodListener",
+   "OK",
+   "1 cand | Lh51/t;::onLocationChanged"
+  ],
+  [
+   "FakeLocation:methodListenerWgs84",
+   "OK",
+   "1 cand | Lh51/u;::onLocationChanged"
+  ],
+  [
+   "FakeLocation:methodDefaultManager",
+   "OK",
+   "1 cand | Lmf/c;::onLocationChanged"
+  ],
+  [
+   "FeatureFlagManager:classFeatureFlagBase",
+   "OK",
+   "39277 cand | Lcom/tencent/wechat/aff/mm_foundation/ZIDL_JhX8rYMLB;::ZIDL_B; Lg44/m6;::onClick; Li44/a;::a"
+  ],
+  [
+   "FeatureFlagManager:methodRepairerConfigApiGet",
+   "OK",
+   "1 cand | Lou5/n1;::b"
+  ],
+  [
+   "ForceTabletMode:methodIsTablet2",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "ForceTabletMode:methodOtherDeviceLoginButtonIsVisible",
+   "OK",
+   "1 cand | Lva1/h0;::a"
+  ],
+  [
+   "ForceTabletMode:methodCgiCheckLoginAsPad",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "ModifySportsStepCount:methodGetSteps",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sport/model/d;::a"
+  ],
+  [
+   "ModifySportsStepCount:methodUploadSteps",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sport/model/d;::d"
+  ],
+  [
+   "NerfBackgroundProcessChecker:methodPerformProcessCheck",
+   "OK",
+   "1 cand | Lzv3/b;::run"
+  ],
+  [
+   "PreventModuleDataDeletion:methodNativeFileSystemEntryDelete",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "QrCodeRecord:methodQBarString",
+   "OK",
+   "1 cand | Lv74/v;::g"
+  ],
+  [
+   "RemoveExternalAppSharingSignatureVerify:methodSignCheck",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/model/app/i1;::b"
+  ],
+  [
+   "UseLegacyWalletViewInMePage:methodGetOrderAndCardEntranceInfo",
+   "OK",
+   "1 cand | Ly40/u;::dj"
+  ],
+  [
+   "UseLegacyWalletViewInMePage:methodMoreTabUIHandlePrefOnClick",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/MoreTabUI;::A0"
+  ],
+  [
+   "BlockVoipRingtone:methodPlaySound",
+   "OK",
+   "1 cand | Lx44/u;::dj"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIsDuringCall",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIsMultiTalking",
+   "OK",
+   "2 cand | Lpq/b;::v; Lpq/b;::w"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIsMultiTalking2",
+   "OK",
+   "2 cand | Lpq/b;::v; Lpq/b;::w"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIsCameraUsing",
+   "OK",
+   "1 cand | Lpq/b;::h"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIsCameraUsing2",
+   "OK",
+   "1 cand | Lpq/b;::i"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIsVoiceUsing",
+   "OK",
+   "2 cand | Lpq/b;::C; Lpq/b;::D"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIsVoiceUsing2",
+   "OK",
+   "2 cand | Lpq/b;::C; Lpq/b;::D"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodCheckAppBrandVoiceUsing",
+   "OK",
+   "2 cand | Lpq/b;::e; Lpq/b;::f"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodCheckAppBrandVoiceUsing2",
+   "OK",
+   "2 cand | Lpq/b;::e; Lpq/b;::f"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodMultiTalkCallBack",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodMultiTalkCallBackV2",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodVoipCallBack",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIpCallCallBack",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodFlutterLinkVoipCallBack",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "VirtualVoipVideo:methodLaunchVoipPage",
+   "OK",
+   "1 cand | Lsw5/a2;::invokeSuspend"
+  ],
+  [
+   "VirtualVoipVideo:methodStartCamera",
+   "OK",
+   "1 cand | Lmx5/g0;::invokeSuspend"
+  ]
+ ],
+ "8.0.80": [
+  [
+   "WeAuthApi:classNetSceneJSLogin",
+   "OK",
+   "1 cand | Luo0/c;::<init>"
+  ],
+  [
+   "WeContactApi:ctorNetSceneVerifyUser",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/model/r3;::<init>"
+  ],
+  [
+   "WeContactApi:ctorNetSceneVerifyUserProbe",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeContactLabelApi:classNetSceneModifyContactLabelList",
+   "OK",
+   "1 cand | Ldh3/e;::<init>"
+  ],
+  [
+   "WeContactLabelApi:classNetSceneAddContactLabel",
+   "OK",
+   "2 cand | Ldh3/a;::<init>; Ldh3/a;::<init>"
+  ],
+  [
+   "WeConversationApi:classConversationStorage",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/m4;::<init>"
+  ],
+  [
+   "WeConversationApi:methodUpdateUnreadByTalker",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/m4;::b0"
+  ],
+  [
+   "WeConversationApi:methodDelChatContact",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/m4;::k"
+  ],
+  [
+   "WeConversationApi:methodClearConvRedHintsOnMarkRead",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeConversationApi:methodClearEcsGiftRedLabel",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeConversationApi:methodHiddenConvParent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/m4;::Q"
+  ],
+  [
+   "WeConversationApi:methodGetConvByName",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeConversationApi:methodUpdateConversationByObject",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeConversationApi:methodChatroomStorageGetMemberCount",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/b3;::N1"
+  ],
+  [
+   "WeConversationApi:classChatroomMember",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/a3;::N0"
+  ],
+  [
+   "WeConversationApi:methodSetDnd",
+   "OK",
+   "1 cand | Lw41/e2;::s0"
+  ],
+  [
+   "WeConversationApi:methodSetNoDnd",
+   "OK",
+   "1 cand | Lw41/e2;::D0"
+  ],
+  [
+   "WeConversationApi:methodGetRoomService",
+   "OK",
+   "1 cand | Ljg0/e;::Ej"
+  ],
+  [
+   "WeConversationApi:methodRoomOpLogRequest",
+   "OK",
+   "1 cand | Lcom/tencent/mm/roomsdk/model/factory/f;::b"
+  ],
+  [
+   "WeConversationApi:methodIsPlacedTop",
+   "OK",
+   "2 cand | Lcom/tencent/mm/storage/m4;::J; Lcom/tencent/mm/storage/m4;::K"
+  ],
+  [
+   "WeConversationApi:methodSetPlacedTop",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/m4;::S"
+  ],
+  [
+   "WeConversationApi:methodUnSetPlacedTop",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/m4;::V"
+  ],
+  [
+   "WeConversationApi:methodBuildModContactOplog",
+   "OK",
+   "1 cand | Lw41/e2;::n"
+  ],
+  [
+   "WeConversationApi:methodNotifyConversationChanged",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeConversationApi:methodGetConversationByTalker",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/m4;::p"
+  ],
+  [
+   "WeConversationApi:methodDoDeleteConversation",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/v1;::d"
+  ],
+  [
+   "WeDatabaseApi:classMmKernel",
+   "OK",
+   "1 cand | Lzp0/j1;::h"
+  ],
+  [
+   "WeDatabaseApi:methodGetStorage",
+   "OK",
+   "1 cand | Lzp0/j1;::x"
+  ],
+  [
+   "WeDatabaseApi:classCoreStorage",
+   "OK",
+   "1 cand | Lzp0/b0;::<init>"
+  ],
+  [
+   "WeDatabaseApi:classConfigStorage",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/r3;::f"
+  ],
+  [
+   "WeDatabaseApi:classSqliteDbWrapper",
+   "WARN",
+   "类级命中但无单方法满足: ['Lai5/d0;']"
+  ],
+  [
+   "WeDatabaseApi:methodSqliteWrapperRawQuery",
+   "SIG",
+   "串命中但签名不符: d0;.A(Ljava/lang/String;,Ljava/lang/String;)Z"
+  ],
+  [
+   "WeGroupApi:ctorAddMember",
+   "OK",
+   "1 cand | Ltn/n;::<init>"
+  ],
+  [
+   "WeGroupApi:ctorDelMember",
+   "OK",
+   "1 cand | Ltn/q;::<init>"
+  ],
+  [
+   "WeGroupApi:ctorInviteMember",
+   "OK",
+   "1 cand | Ltn/y;::<init>"
+  ],
+  [
+   "WeMessageApi:classNetSceneSendMsg",
+   "OK",
+   "1 cand | Lq61/s0;::J"
+  ],
+  [
+   "WeMessageApi:classNetSceneQueue",
+   "OK",
+   "1 cand | Lcom/tencent/mm/modelbase/s1;::h"
+  ],
+  [
+   "WeMessageApi:classNetSceneBase",
+   "OK",
+   "1 cand | Lcom/tencent/mm/modelbase/n1;::dispatch"
+  ],
+  [
+   "WeMessageApi:classNetSceneObserverOwner",
+   "OK",
+   "2 cand | Lzf5/h;::getLogTag; Lcom/tencent/mm/modelbase/s1;::b"
+  ],
+  [
+   "WeMessageApi:methodGetSendMsgObject",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMessageApi:methodPostToQueue",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMessageApi:classPatMsgExtension",
+   "OK",
+   "1 cand | Lmw3/l;::Rj"
+  ],
+  [
+   "WeMessageApi:ctorNetSceneSendPat",
+   "OK",
+   "1 cand | Lpw3/b;::<init>"
+  ],
+  [
+   "WeMessageApi:ctorNetSceneRevokeMsg",
+   "OK",
+   "1 cand | Lcom/tencent/mm/modelsimple/d1;::<init>"
+  ],
+  [
+   "WeMessageApi:ctorNetSceneSendMsg",
+   "SIG",
+   "串命中但签名不符: s0;.<init>(Ljava/lang/String;,Ljava/lang/String;,I,I,Ljava/lang/Object;,Ljava/lang/String;)V"
+  ],
+  [
+   "WeMessageApi:classImportMultiVideo",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "WeMessageApi:classAppMessage",
+   "OK",
+   "2 cand | Lxx0/r;::v; Lxx0/r;::d"
+  ],
+  [
+   "WeMessageApi:methodSendAppMsg",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/model/app/k0;::O"
+  ],
+  [
+   "WeMessageApi:methodShareFile",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMessageApi:classMsgInfo",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/f9;::k3"
+  ],
+  [
+   "WeMessageApi:classMsgInfoStorage",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/g9;::<init>"
+  ],
+  [
+   "WeMessageApi:methodMsgInfoHandleApiInsertMessage",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/g9;::cc"
+  ],
+  [
+   "WeMessageApi:methodMsgInfoStorageInsertMessage",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/g9;::Zb"
+  ],
+  [
+   "WeMessageApi:classChattingContext",
+   "OK",
+   "1 cand | Lwk5/d;::K"
+  ],
+  [
+   "WeMessageApi:methodChattingContextGetTalker",
+   "OK",
+   "1 cand | Lwk5/d;::x"
+  ],
+  [
+   "WeMessageApi:classChattingDataAdapter",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/adapter/k;::d1"
+  ],
+  [
+   "WeMessageApi:classTransformChattingComponent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/component/gp;::A"
+  ],
+  [
+   "WeMessageApi:methodGetIsTransformed",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMessageApi:methodQuoteCompose",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChatFooter;::Q0"
+  ],
+  [
+   "WeMessageApi:classMvvmBase",
+   "WARN",
+   "类级命中但无单方法满足: ['Lcq0/o;']"
+  ],
+  [
+   "WeMessageApi:classImageTask",
+   "OK",
+   "1 cand | Lta0/g;::<init>"
+  ],
+  [
+   "WeMessageApi:classConfigLogic",
+   "OK",
+   "1 cand | Lw41/z1;::L"
+  ],
+  [
+   "WeMessageApi:classImageServiceImpl",
+   "OK",
+   "5 cand | Lxa0/w;::Nj; Lxa0/w;::Wj; Lxa0/w;::Xj"
+  ],
+  [
+   "WeMessageApi:classVoiceNameGen",
+   "OK",
+   "1 cand | Lq71/e1;::h"
+  ],
+  [
+   "WeMessageApi:classVfs",
+   "WARN",
+   "类级命中但无单方法满足: ['Lcom/tencent/mm/vfs/z6;']"
+  ],
+  [
+   "WeMessageApi:classPathUtil",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMessageApi:methodChattingDataAdapterOnBindViewHolder",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/adapter/k;::C0"
+  ],
+  [
+   "WeMessageApi:classVoiceLogic",
+   "OK",
+   "1 cand | Lq71/e1;::h"
+  ],
+  [
+   "WeMessageApi:methodSetVoice",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMessageApi:methodGetAmrFullPath",
+   "OK",
+   "1 cand | Luv/p0;::Hj"
+  ],
+  [
+   "WeMessageApi:methodStartRecvAndSend",
+   "OK",
+   "1 cand | Lbm/z0;::b"
+  ],
+  [
+   "WeMessageApi:classSceneVoiceService",
+   "WARN",
+   "类级命中但无单方法满足: ['Lq71/w0;']"
+  ],
+  [
+   "WeMessageApi:methodRunVoiceService",
+   "OK",
+   "1 cand | Lbm/z0;::e"
+  ],
+  [
+   "WeMessageApi:methodGetMsgInfoByTalkerAndSvrId",
+   "OK",
+   "3 cand | Lcom/tencent/mm/storage/g9;::K1; Lcom/tencent/mm/storage/g9;::U3; Lcom/tencent/mm/storage/g9;::je"
+  ],
+  [
+   "WeMessageApi:classEmojiFileEncryptMgr",
+   "OK",
+   "1 cand | Ljr/a;::c"
+  ],
+  [
+   "WeMessageApi:methodLoadEmojiFile",
+   "SIG",
+   "串命中但签名不符: k;.f(Lcom/tencent/mm/storage/emotion/EmojiInfo;,Z,Lqr/q;)Lqr/j;"
+  ],
+  [
+   "WeMessageApi:classAppAttachAutoDownload",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/model/app/c0;::run"
+  ],
+  [
+   "WeMessageApi:methodToggleMessageSelection",
+   "OK",
+   "4 cand | Lfj0/e3;::Qj; Lhr3/b0;::b; Lcom/tencent/mm/ui/chatting/adapter/k;::j1"
+  ],
+  [
+   "WePaymentApi:ctorNetSceneTransferOperation",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/remittance/model/n0;::<init>"
+  ],
+  [
+   "WePaymentApi:classReceiveLuckyMoney",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/luckymoney/model/n6;::<init>"
+  ],
+  [
+   "WePaymentApi:classOpenLuckyMoney",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/luckymoney/model/h6;::<init>"
+  ],
+  [
+   "WePaymentApi:methodReceiveLuckyMoneyOnGYNetEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WePaymentApi:methodOpenLuckyMoneyOnGYNetEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeServiceApi:methodServiceManagerGetService",
+   "OK",
+   "1 cand | Lfi5/n0;::c"
+  ],
+  [
+   "WeServiceApi:classEmojiFeatureService",
+   "OK",
+   "1 cand | Lcom/tencent/mm/feature/emoji/b0;::onAccountInitialized"
+  ],
+  [
+   "WeServiceApi:classStorageFeatureService",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "WeServiceApi:classChatroomService",
+   "OK",
+   "2 cand | Lw12/a;::b; Lw12/a;::c"
+  ],
+  [
+   "WeServiceApi:classImageInfoStorage",
+   "OK",
+   "1 cand | Lg61/k0;::V1"
+  ],
+  [
+   "WeServiceApi:methodDownloadImageServiceDownloadImage",
+   "OK",
+   "1 cand | Lg61/j;::b"
+  ],
+  [
+   "WeServiceApi:classImageFeatureService",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeServiceApi:methodApiManagerGetApi",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/manager/c;::a"
+  ],
+  [
+   "WeServiceApi:classVideoService",
+   "OK",
+   "1 cand | Ln71/n1;::onAccountReleased"
+  ],
+  [
+   "WeServiceApi:classEmojiMgrImpl",
+   "OK",
+   "1 cand | Li82/h;::W"
+  ],
+  [
+   "WeServiceApi:classEmojiInfoStorage",
+   "OK",
+   "1 cand | Lwh5/l;::i3"
+  ],
+  [
+   "WeServiceApi:classEmojiStorageMgr",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/n5;::<init>"
+  ],
+  [
+   "WeServiceApi:methodSaveEmojiThumb",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/emotion/EmojiInfo;::m0"
+  ],
+  [
+   "WeTextStatusApi:classTextStatusRecord",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeTextStatusApi:methodLatestStatusByUsername",
+   "OK",
+   "2 cand | Lbr4/c;::b; Lbr4/c;::i"
+  ],
+  [
+   "WeTextStatusApi:methodTextStatusTopicInfo",
+   "OK",
+   "1 cand | Lhi0/j0;::a"
+  ],
+  [
+   "WeTextStatusApi:methodSetTextStatusIcon",
+   "OK",
+   "1 cand | Lks4/q;::V"
+  ],
+  [
+   "WeXmlParserApi:methodXmlParser",
+   "OK",
+   "1 cand | Lcom/tencent/mm/sdk/platformtools/ja;::d"
+  ],
+  [
+   "WeNetSceneApi:methodAddNetSceneToQueue",
+   "OK",
+   "1 cand | Lcom/tencent/mm/modelbase/s1;::h"
+  ],
+  [
+   "WePacketHelper:classProtoBase",
+   "SIG",
+   "串命中但签名不符: f;.op(I,[Ljava/lang/Object;)I"
+  ],
+  [
+   "WePacketHelper:classRawReq",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WePacketHelper:classGenericResp",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WePacketHelper:classConfigBuilder",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WePacketHelper:classNetScenePat",
+   "WARN",
+   "类级命中但无单方法满足: ['Lpw3/b;']"
+  ],
+  [
+   "WePacketHelper:classIOnSceneEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WePacketHelper:classCallbackIface",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WePacketHelper:methodGetNetQueue",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeTransferApi:classNetSceneTenpayRemittanceGen",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/remittance/model/r0;::<init>"
+  ],
+  [
+   "WePacketDispatcher:classOnGYNetEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeAlertDialogApi:classMmAlert",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/recharge/ui/PhoneRechargeUI;::onActivityResult"
+  ],
+  [
+   "WeChatInputBarMenuApi:methodSendMessage",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/z1;::onClick"
+  ],
+  [
+   "WeChatInputBarMenuApi:methodAppGridGetView",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/c;::getView"
+  ],
+  [
+   "WeChatMessageContextMenuApi:methodCreateMenu",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/o0;::a"
+  ],
+  [
+   "WeChatMessageContextMenuApi:methodSelectMenuItem",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/r0;::onMMMenuItemSelected"
+  ],
+  [
+   "WeChatMessageContextMenuApi:methodMultiSetButtonListener",
+   "OK",
+   "2 cand | Lcom/tencent/mm/ui/chatting/ToolsBar;::a; Lcom/tencent/mm/ui/chatting/ChattingFooterMoreBtnBar;::b"
+  ],
+  [
+   "WeChatMessageContextMenuApi:methodMultiRebuildButtons",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeChatMessageContextMenuApi:methodMultiUpdateSelection",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeChatMessageContextMenuApi:methodMultiGetSelectedMessages",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeChatMessageViewApi:methodChatItemOnBindView",
+   "OK",
+   "1 cand | Lnm5/g;::h"
+  ],
+  [
+   "WeChatMessageViewApi:methodChatItemOnViewRecycled",
+   "OK",
+   "1 cand | Lcom/tencent/mm/view/recyclerview/WxRecyclerAdapter;::P0"
+  ],
+  [
+   "WeContactHeaderApi:bindHeader",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/profile/ui/NormalProfileHeaderPreference;::x"
+  ],
+  [
+   "WeConversationContextMenuApi:methodOnCreateMenu",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/x3;::onCreateContextMenu"
+  ],
+  [
+   "WeConversationContextMenuApi:methodOnItemSelected",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/v3;::onMMMenuItemSelected"
+  ],
+  [
+   "WeConversationListViewApi:methodLegacyGetView",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "WeConversationListViewApi:methodMvvmGetView",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeConversationListViewApi:methodListViewCheckEmptyFooter",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/ConversationListView;::h"
+  ],
+  [
+   "WeConversationListViewApi:fieldListViewActionBar",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/ConversationListView;::v"
+  ],
+  [
+   "WeConversationListViewApi:classConversationListHost",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeConversationListViewApi:classConversationRecyclerAdapter",
+   "OK",
+   "1 cand | Lip5/v;::<init>"
+  ],
+  [
+   "WeHomeScreenPopupMenuApi:methodAddItem",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/HomeUI;::r"
+  ],
+  [
+   "WeHomeScreenPopupMenuApi:methodHandleItemClick",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/zg;::onItemClick"
+  ],
+  [
+   "WeHomeScreenPopupMenuApi:classMenuItemData",
+   "OK",
+   "1556 cand | Lcom/tencent/mm/ui/HomeUI$$i;::a; Lcom/tencent/mm/ui/TipUseDuplicateGroupUI;::onCreate; Lcom/tencent/mm/ui/base/preference/CheckPreference;::<init>"
+  ],
+  [
+   "WeHomeScreenPopupMenuApi:classMenuItemWrapper",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMainActivityBeautifyApi:methodDoOnCreate",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/MainTabUI;::d"
+  ],
+  [
+   "WeMainActivityBeautifyApi:methodShowPlusMenu",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:classSnsService",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/sns/model/h6;::n; Lcom/tencent/mm/plugin/sns/model/h6;::o"
+  ],
+  [
+   "WeMomentsApi:classImproveSnsInfo",
+   "OK",
+   "1 cand | Lcl4/p;::toString"
+  ],
+  [
+   "WeMomentsApi:classImproveInteractionLayout",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/improve/view/ImproveInteractionLayout;::<clinit>"
+  ],
+  [
+   "WeMomentsApi:fieldInteractionSnsInfo",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodSendLike",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodCancelLike",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodSendTextComment",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodSendCommentWithFlag",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodSetCommentContentText",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsInfoByLocalId",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/f2;::D2"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsInfoStorage",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsInfoBySnsId",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/sns/storage/f2;::V1; Lcom/tencent/mm/plugin/sns/storage/f2;::c5"
+  ],
+  [
+   "WeMomentsApi:classUploadPackHelper",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/i8;::i"
+  ],
+  [
+   "WeMomentsApi:classSnsMediaObj",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/o2;::I1"
+  ],
+  [
+   "WeMomentsApi:ctorUploadPackHelper",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodCommit",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/i8;::i"
+  ],
+  [
+   "WeMomentsApi:methodSetContentDes",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/i8;::v"
+  ],
+  [
+   "WeMomentsApi:methodSetSdkId",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/i8;::L"
+  ],
+  [
+   "WeMomentsApi:methodSetSdkAppName",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/i8;::K"
+  ],
+  [
+   "WeMomentsApi:methodSetUploadList",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/i8;::Y"
+  ],
+  [
+   "WeMomentsApi:methodAddImageMediaObjByPath",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/i8;::a"
+  ],
+  [
+   "WeMomentsApi:methodAddSightObjectByPath",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/i8;::f"
+  ],
+  [
+   "WeMomentsApi:classSnsUploadElement",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/data/w0;::<init>"
+  ],
+  [
+   "WeMomentsApi:ctorSnsUploadElement",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:classSnsUtil",
+   "WARN",
+   "类级命中但无单方法满足: ['Lcom/tencent/mm/plugin/sns/data/a1;']"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsBigName",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/data/a1;::J"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsThumbName",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/webview/ui/tools/jsapi/h1;::K; Lcom/tencent/mm/plugin/sns/data/a1;::U"
+  ],
+  [
+   "WeMomentsApi:classSnsPathHelper",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j6;::c"
+  ],
+  [
+   "WeMomentsApi:methodGetMediaFilePath",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j6;::d"
+  ],
+  [
+   "WeMomentsApi:classSnsVideoLogic",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j7;::p"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsVideoPath",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/sns/model/j7;::p; Lvi4/k;::d"
+  ],
+  [
+   "WeMomentsApi:methodGenCdnMediaId",
+   "SIG",
+   "串命中但签名不符: j7;.c(I,Lgd5/bs4;)Ljava/lang/String;"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsVideoFullPath",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j7;::o"
+  ],
+  [
+   "WeMomentsApi:methodIsSnsVideoDownloadFinished",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j7;::w"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsVideoThumbImagePath",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/j7;::q"
+  ],
+  [
+   "WeMomentsApi:classSnsCore",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/p4;::mk"
+  ],
+  [
+   "WeMomentsApi:methodGetAccSnsPath",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/p4;::Hj"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsVideoService",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/p4;::wk"
+  ],
+  [
+   "WeMomentsApi:methodDownloadVideo",
+   "SIG",
+   "串命中但签名不符: s7;.m(Lgd5/bs4;,I,Ljava/lang/String;,Z,Z,I,Ljava/lang/String;)Z"
+  ],
+  [
+   "WeMomentsApi:classSnsDownloadManager",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/n0;::b"
+  ],
+  [
+   "WeMomentsApi:methodGetSnsDownManager",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/p4;::jk"
+  ],
+  [
+   "WeMomentsApi:methodAddDownLoadSns",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/n0;::d"
+  ],
+  [
+   "WeMomentsApi:classSnsSourceScene",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/s7;::<clinit>"
+  ],
+  [
+   "WeMomentsApi:classXs4",
+   "OK",
+   "1 cand | Lgd5/x05;::<init>"
+  ],
+  [
+   "WeMomentsApi:methodSerializeMusicShareXml",
+   "OK",
+   "1 cand | Lp63/md;::a"
+  ],
+  [
+   "WeMomentsApi:methodSerializeFinderFeed",
+   "OK",
+   "1 cand | Lp63/p5;::f"
+  ],
+  [
+   "WeMomentsApi:methodExportVideoToAlbum",
+   "OK",
+   "1 cand | Lcom/tencent/mm/platformtools/ExportFileUtil;::g"
+  ],
+  [
+   "WeMomentsApi:methodExportImageToAlbum",
+   "OK",
+   "1 cand | Lcom/tencent/mm/platformtools/ExportFileUtil;::b"
+  ],
+  [
+   "WeMomentsApi:classGalleryEntryUi",
+   "WARN",
+   "类级命中但无单方法满足: ['Lcom/tencent/mm/plugin/gallery/ui/GalleryEntryUI;']"
+  ],
+  [
+   "WeMomentsApi:classSnsUploadUi",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/SnsUploadUI;::V7"
+  ],
+  [
+   "WeMomentsApi:classSnsUiAction",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/SnsUIAction;::l"
+  ],
+  [
+   "WeMomentsApi:methodSnsUiActionOnActivityResult",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/SnsUIAction;::l"
+  ],
+  [
+   "WeMomentsApi:methodSnsUploadOnCreate",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/SnsUploadUI;::onCreate"
+  ],
+  [
+   "WeMomentsApi:classGalleryLivePhotoMediaItem",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeMomentsApi:methodRefreshTimeline",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "WeMomentsContextMenuApi:methodOnCreateMenu",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/listener/h1;::onCreateContextMenu"
+  ],
+  [
+   "WeMomentsContextMenuApi:methodOnItemSelected",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/listener/c;::onMMMenuItemSelected"
+  ],
+  [
+   "WeMomentsContextMenuApi:methodImproveOnItemSelectedRegister2",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "WeMomentsContextMenuApi:methodImproveOnItemSelectedRegister3",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "WeMomentsContextMenuApi:methodImproveMultiPhotoOnItemSelected",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "WeMomentsContextMenuApi:methodSnsInfoStorage",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/f2;::I2"
+  ],
+  [
+   "WeSettingsInjector:classSettingItemClassesProvider",
+   "OK",
+   "1 cand | Lr44/f;::<init>"
+  ],
+  [
+   "WeSettingsInjector:classBaseSettingItem",
+   "WARN",
+   "类级命中但无单方法满足: ['Lfb4/f;', 'Lcom/tencent/mm/plugin/setting/ui/setting_new/settings/SettingGroupHelpItem;']"
+  ],
+  [
+   "WeSettingsInjector:classBaseSettingSwitchItem",
+   "WARN",
+   "类级命中但无单方法满足: ['Lfb4/g;', 'Lcom/tencent/mm/plugin/setting/ui/setting_new/settings/privacy_permission/SettingActivityItemWechatInfo;']"
+  ],
+  [
+   "WeSettingsInjector:classSettingLocation",
+   "OK",
+   "1 cand | Lna4/u;::toString"
+  ],
+  [
+   "WeSettingsInjector:methodSettingGroupAccountInfoGetStringId",
+   "OK",
+   "7 cand | Lkd5/k;::onClick; Ln00/i1;::invoke; Ln00/j1;::invoke"
+  ],
+  [
+   "WeSettingsInjector:methodSettingGroupAccountInfoReturns1",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeSettingsInjector:methodSettingGroupPersonalInfoGetGroupNameResId",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeSettingsInjector:methodResourceHelperGetStringById",
+   "OK",
+   "1 cand | Laf5/a;::r"
+  ],
+  [
+   "WeSettingsInjector:methodPluginHelperLaunchIntent",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeSettingsInjector:classIntentAction",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeShortVideosShareMenuApi:methodCreateMenu1",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/finder/feed/ww;::onCreateMMMenu"
+  ],
+  [
+   "WeShortVideosShareMenuApi:methodOnSelectMenuItem1",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/finder/feed/ix;::onMMMenuItemSelected"
+  ],
+  [
+   "WeShortVideosShareMenuApi:methodCreateMenu2",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/finder/feed/c0;::p"
+  ],
+  [
+   "WeShortVideosShareMenuApi:methodOnSelectMenuItem2",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/finder/feed/c0;::q"
+  ],
+  [
+   "WeShortVideosShareMenuApi:methodCreateMenu3",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/finder/feed/vo;::onCreateMMMenu"
+  ],
+  [
+   "WeShortVideosShareMenuApi:methodOnSelectMenuItem3",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/finder/feed/cp;::onMMMenuItemSelected"
+  ],
+  [
+   "WeWebViewApi:xwebOnPageFinished",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "WeWebViewApi:androidOnPageFinished",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "ApplyDialogBackgroundBlur:classMmAlertDialog",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/widget/dialog/j0;::dismiss"
+  ],
+  [
+   "ApplyDialogBackgroundBlur:classMmProgressDialog",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/widget/dialog/u3;::d"
+  ],
+  [
+   "ApplyDialogBackgroundBlur:classMmQuickDialog",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "CenterProfileCard:methodBindAccountInfo",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisableChatBackgroundDimming:methodSetChatBackground",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/component/a3;::y0"
+  ],
+  [
+   "HideMeTabPageItems:methodOnViewCreated",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideOtherDevicesBanner:methodSetOtherOnlineBannerVisibility",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/banner/l0;::k"
+  ],
+  [
+   "ReplaceNavigationBar:methodRecentPageHideAnimationStart",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "ReplaceNavigationBar:methodRecentPageClose",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/taskbar/ui/b0;::n"
+  ],
+  [
+   "ReplaceNavigationBar:methodUpdateTabUnread",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/LauncherUIBottomTabView;::k"
+  ],
+  [
+   "ReplaceNavigationBar:methodChangeTab",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/MainTabUI;::a"
+  ],
+  [
+   "ReplaceNavigationBar:methodUpdateFriendTabUnread",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/LauncherUIBottomTabView;::j"
+  ],
+  [
+   "ReplaceNavigationBar:methodShowFriendPoint",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/LauncherUIBottomTabView;::f"
+  ],
+  [
+   "ReplaceNavigationBar:methodUpdateContactTabUnread",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/LauncherUIBottomTabView;::i"
+  ],
+  [
+   "UnifiedBeautify:methodInitImageView",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HomeSidePanel:classWalletCache",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HomeSidePanel:classWalletPayPlugin",
+   "OK",
+   "6 cand | Lcom/tencent/mm/plugin/wxpay/PluginWxPay$2;::callback; Lcom/tencent/mm/plugin/wxpay/f;::run; Lcom/tencent/mm/plugin/wxpay/g;::onAccountInitialized"
+  ],
+  [
+   "HomeSidePanel:methodWalletCacheRead",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HomeSidePanel:methodWalletCacheWrite",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "AntiMessageRecall:methodRevokeMsgSceneInit",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "AntiMessageRecall:methodRevokeMsgSceneEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "AntiReadReceipts:methodLoadFinderImage",
+   "OK",
+   "1 cand | Lph2/l;::i"
+  ],
+  [
+   "AntiSecMsg:methodRawSfnCheck",
+   "OK",
+   "2 cand | Lcom/tencent/mm/ui/chatting/x3;::b; Lw41/oa;::C"
+  ],
+  [
+   "AntiSecMsg:methodFullSecCheck",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "AutoEnableSendAsMediaGroup:methodInitSendAsMediaGroupingViews",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/gallery/ui/AlbumPreviewUI;::initView"
+  ],
+  [
+   "AutoEnableSendAsMediaGroup:methodUpdateSendAsMediaGroupViews",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/gallery/ui/ImagePreviewUI;::z8; Lcom/tencent/mm/plugin/gallery/ui/AlbumPreviewUI;::Z8"
+  ],
+  [
+   "AutoEnableSendAsMediaGroup:sendAsMediaGroupField",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/gallery/ui/ImagePreviewUI;::z8; Lcom/tencent/mm/plugin/gallery/ui/AlbumPreviewUI;::Z8"
+  ],
+  [
+   "AutoEnableSendAsMediaGroup:sendAsMediaGroupCheckBoxField",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "BlockAbnormalSizeStickers:ctorMmWxgfDrawable",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/gif/u;::<init>"
+  ],
+  [
+   "BlockAtAllNotifications:methodDealNotify",
+   "OK",
+   "1 cand | Lcom/tencent/mm/booter/notification/x;::d"
+  ],
+  [
+   "BlockAtAllNotifications:methodNotifyForLightPush",
+   "OK",
+   "1 cand | Lcom/tencent/mm/booter/notification/e0;::f"
+  ],
+  [
+   "BypassRiskFileBlocking:methodRiskFileFlag",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "ChatFooterHooks:methodInitSmileyBtn",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChatFooter;::y0"
+  ],
+  [
+   "ChatToolbar:methodAppPanelInitAppGrid",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/AppPanel;::r"
+  ],
+  [
+   "ChatToolbar:methodAppPanelOnMeasure",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/g;::a"
+  ],
+  [
+   "ConversationAggregation:methodConversationStorageQueryByParent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/m4;::s"
+  ],
+  [
+   "ConversationAggregation:methodSelectConversationDoClickUser",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/transmit/SelectConversationUI;::q8"
+  ],
+  [
+   "ConversationAggregation:methodMvvmMainListItemClick",
+   "OK",
+   "1 cand | Lls5/u2;::l"
+  ],
+  [
+   "ConversationAggregation:methodMvvmSearchItemClick",
+   "SIG",
+   "串命中但签名不符: x4;.l(Landroid/view/View;,Lqw5/c;,I)V"
+  ],
+  [
+   "ConversationAggregation:methodShowPopupMenu",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "ConversationGrouping:methodOnTabCreate",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/MainUI;::u0"
+  ],
+  [
+   "CustomChatInputBarPlaceholderText:methodChatFooterCanSend",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChatFooter;::L"
+  ],
+  [
+   "DisableMessageCollapsing:methodFoldMsg",
+   "OK",
+   "4 cand | Lcom/tencent/mm/ui/chatting/viewitems/b0;::r; Lw41/hb;::j0; Lw41/oa;::J"
+  ],
+  [
+   "DisablePat:methodAvatarDoubleClick",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/b6;::a"
+  ],
+  [
+   "DisablePinnedChatsCollapsing:methodAddCollapseChatItem",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/z5;::M"
+  ],
+  [
+   "DisablePinnedChatsCollapsing:methodIfShouldAddCollapseChatItem",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/conversation/z5;::G"
+  ],
+  [
+   "DisablePinnedChatsCollapsing:methodRecyclerShouldShowFoldItem",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisplayGroupMemberRoles:methodGetChatroomData",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/a3;::r0"
+  ],
+  [
+   "EmojiGameControl:methodRandom",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "EmojiGameControl:methodPanelClick",
+   "OK",
+   "1 cand | Lyr/p;::b"
+  ],
+  [
+   "FakeVoiceDuration:methodVoiceRecorderGetLength",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "FloatingChatFooter:methodRefreshBottomHeight",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChatFooter;::r1"
+  ],
+  [
+   "FloatingChatFooter:methodSwitchPanel",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChatFooter;::f2"
+  ],
+  [
+   "FloatingChatFooter:methodScrollContentTo",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChattingScrollLayout;::c"
+  ],
+  [
+   "FloatingChatFooter:methodConfigPanel",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChatFooter;::Q"
+  ],
+  [
+   "FloatingChatFooter:methodEnterKeyboardState",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/ChatFooter;::a2"
+  ],
+  [
+   "FloatingChatFooter:methodUpdateFullScreenEditHeight",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/t8;::v"
+  ],
+  [
+   "FloatingChatFooter:methodDetermineExtent",
+   "OK",
+   "1 cand | Lgw5/f0;::b"
+  ],
+  [
+   "FloatingChatHeader:methodTipsExpandAnimationUpdate",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "FloatingChatHeader:methodTipsFoldAnimationUpdate",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "MarkdownRendering:classItemFactory",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/vt;::<init>"
+  ],
+  [
+   "MarkdownRendering:methodMarkdownPreprocess",
+   "OK",
+   "1 cand | Lao5/c9;::k0"
+  ],
+  [
+   "MarkdownRendering:classMsgInfoWrapper",
+   "WARN",
+   "类级命中但无单方法满足: ['Lqm5/d;']"
+  ],
+  [
+   "MessageEntranceAnimation:methodChattingAdapterGetItem",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "MonitorGroupMemberOperations:methodHandleSpanClick",
+   "OK",
+   "1 cand | Lcom/tencent/mm/app/plugin/URISpanHandlerSet$LuckyMoneyUriSpanHandler;::d"
+  ],
+  [
+   "QuickBackToBottom:methodComponentInit",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/component/xh;::a"
+  ],
+  [
+   "QuickBackToBottom:methodGetMsgCount",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/g9;::M9"
+  ],
+  [
+   "QuickBackToBottom:methodLocationByMsgId",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/component/xh;::u0"
+  ],
+  [
+   "QuickBackToBottom:methodSetShowHistoryMsgTipId",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/adapter/k;::i1"
+  ],
+  [
+   "QuickRemoveQuote:methodSupportAutoCompleteOnKey",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/chat/vf;::onKey"
+  ],
+  [
+   "QuickRemoveQuote:methodShowMsgQuoteContainer",
+   "OK",
+   "28 cand | Lcom/tencent/maas/MJMaasCore$RenderingParams;::<init>; Lik2/p1;::e; Ltc5/r;::M7"
+  ],
+  [
+   "QuotedMessageDirectJump:methodClickEvent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/qc;::c"
+  ],
+  [
+   "QuotedMessageDirectJump:methodClickToPositionEvent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/qc;::e"
+  ],
+  [
+   "QuotedMessageDirectJump:methodGetQuoteMessageInfo",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/qc;::b"
+  ],
+  [
+   "QuotedMessageDirectJump:classEnumQuoteJumpToPositionSource",
+   "OK",
+   "1 cand | Lc10/v0;::<clinit>"
+  ],
+  [
+   "RedirectDownloadPath:methodDownloadFile",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RedirectDownloadPath:methodInitDownloadAttach",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RedirectDownloadPath:methodInsertDownloadAttach",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodGetCustomEmojiMaxSize",
+   "OK",
+   "1 cand | Ltr/a0;::a"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodComputeEmojiStorageState",
+   "OK",
+   "1 cand | Ltr/w;::a"
+  ],
+  [
+   "RemoveCustomStickersLimit:classMmkv",
+   "OK",
+   "1 cand | Lcom/tencent/mm/sdk/platformtools/o4;::N"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodGetMmkv",
+   "OK",
+   "1 cand | Lcom/tencent/mm/sdk/platformtools/o4;::N"
+  ],
+  [
+   "RemoveCustomStickersLimit:classCgiBack",
+   "OK",
+   "1 cand | Lcom/tencent/mm/modelbase/f;::toString"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodCreateCgiBack",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodAddEmojiOnSceneEnd",
+   "OK",
+   "1 cand | Lfs/f;::call"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodNetSceneBackupEmojiOperateOnGYNetEnd",
+   "OK",
+   "1 cand | Lj82/g;::onGYNetEnd"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodChattingUiEmoji",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/component/ec;::u0"
+  ],
+  [
+   "RemoveCustomStickersLimit:methodConditionallyShowDialog",
+   "OK",
+   "1 cand | Lcom/tencent/mm/feature/emoji/h4;::Ej"
+  ],
+  [
+   "RemoveMessageSelectionLimit:methodGetSelectedMessageCount",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveMessageSelectionLimit:classChatItemQuickSelect",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/component/f1;::C0"
+  ],
+  [
+   "RemoveMessageSelectionLimit:methodSetQuickSelectViewEnabled1",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveMessageSelectionLimit:methodSetQuickSelectViewEnabled2",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "SendSecMsg:methodMergeSecNode",
+   "OK",
+   "1 cand | Lw41/oa;::P"
+  ],
+  [
+   "SuperConversationPinning:methodSqliteWrapperRawQuery",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "SuperConversationPinning:methodSqliteWrapperQuery",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "SuperConversationPinning:classConversation",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/l4;::A0"
+  ],
+  [
+   "SuperConversationPinning:classMvvmConversationAdapter",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "SwipeConversationOperations:classConversationAdapter",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "SwipeConversationOperations:classMvvmConversationAdapter",
+   "OK",
+   "1 cand | Lcp5/a1;::<init>"
+  ],
+  [
+   "SwipeMessageOperations:classChattingItemContainer",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/kh;::<init>"
+  ],
+  [
+   "SwipeMessageOperations:methodChatListOnTouch",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/w8;::onTouch"
+  ],
+  [
+   "SwipeMessageOperations:classChattingUiFootComponent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/component/ld;::onNotifyChange"
+  ],
+  [
+   "SwipeMessageOperations:methodGetMsgInfo",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/viewitems/ws;::b"
+  ],
+  [
+   "VoiceMessagePlaybackOptimization:classAutoPlay",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/x0;::s1"
+  ],
+  [
+   "VoiceMessagePlaybackOptimization:methodSensorCallback",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/x0;::s1"
+  ],
+  [
+   "VoiceMessagePlaybackOptimization:methodSwitchTask",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "VoiceMessagePlaybackOptimization:methodSetSpeakerOn",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/x0;::G"
+  ],
+  [
+   "VoiceMessagePlaybackOptimization:methodSwitchSpeaker",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/chatting/x0;::K"
+  ],
+  [
+   "MentionMembers:methodMergeMsgSourceNode",
+   "OK",
+   "1 cand | Lw41/oa;::O"
+  ],
+  [
+   "AutoAcceptFriendRequests:methodVerifyAccept",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/model/r3;::<init>"
+  ],
+  [
+   "AutoAcceptFriendRequests:ctorVerifyUserAccept",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/model/r3;::<init>"
+  ],
+  [
+   "AutoAcceptFriendRequests:methodVerifyOkClick",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "AutoAddNearbyFriends:methodCreateMenu",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "AutoAddNearbyFriends:methodMenuOnClick",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodNotificationAvatar",
+   "OK",
+   "1 cand | Lym/z;::b"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodDesktopShortcut",
+   "OK",
+   "1 cand | Lxv1/c;::f"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodAddressLayout",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodMvvmLoadAvatar1",
+   "OK",
+   "1 cand | Lzs1/s;::Gj"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodMvvmLoadAvatar2",
+   "OK",
+   "2 cand | Lzs1/s;::Fj; Lzs1/s;::Hj"
+  ],
+  [
+   "CustomLocalFriendAvatars:classAvatarDrawable",
+   "WARN",
+   "类级命中但无单方法满足: ['Lcom/tencent/mm/feature/avatar/w;']"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodPluginsdkLoadAvatar",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/ui/u;::a"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodHdGallerySetUsername",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodRoundBitmap",
+   "SIG",
+   "串命中但签名不符: x;.r0(Landroid/graphics/Bitmap;,Z,F,Z,[I)Landroid/graphics/Bitmap;"
+  ],
+  [
+   "CustomLocalFriendAvatars:methodConversationAvatar",
+   "WARN",
+   "类级命中但无单方法满足: ['Lcom/tencent/mm/pluginsdk/ui/u;']"
+  ],
+  [
+   "RoundAvatars:ctorAvatarCreate",
+   "OK",
+   "2 cand | Lat1/e;::<init>; Lat1/e;::c"
+  ],
+  [
+   "SplitGroupCall:methodEnterTalkRoom",
+   "OK",
+   "1 cand | Llp4/f0;::h"
+  ],
+  [
+   "SplitGroupCall:methodExitTalkRoom",
+   "OK",
+   "1 cand | Llp4/f0;::i"
+  ],
+  [
+   "SplitGroupCall:methodGetTalkRoomServer",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "SplitGroupCall:fieldCurrentTalkRoom",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideContacts:methodSqliteWrapperRawQuery",
+   "SIG",
+   "串命中但签名不符: d0;.A(Ljava/lang/String;,Ljava/lang/String;)Z"
+  ],
+  [
+   "HideContacts:methodAddressMvvmListPreprocessList",
+   "OK",
+   "21 cand | Lcom/tencent/mm/plugin/textstatus/ui/bf;::invoke; Lul5/a1;::invoke; Lul5/m0;::invoke"
+  ],
+  [
+   "HideContacts:methodAtSomeoneMvvmListPreprocessList",
+   "OK",
+   "21 cand | Lcom/tencent/mm/plugin/textstatus/ui/bf;::invoke; Lul5/a1;::invoke; Lul5/m0;::invoke"
+  ],
+  [
+   "HideContacts:methodSeeRoomMemberSetMemberList",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideContacts:methodSelectMemberUiGetMemberList",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideContacts:methodFavoriteAdapterSetDataList",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/fav/ui/adapter/c;::r"
+  ],
+  [
+   "HideContacts:methodFinderLikeDrawerRefresh",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "HideContacts:methodFinderLikeDrawerLoadMore",
+   "WARN",
+   "类级命中但无单方法满足: ['Lcom/tencent/mm/plugin/finder/feed/tc;', 'Lcom/tencent/mm/plugin/finder/feed/x3;']"
+  ],
+  [
+   "HideContacts:methodFtsSearchChatroomMemberTask",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideContacts:methodFtsSearchCommonChatroomUserTask",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideContacts:methodLabelUserNamesById",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/h4;::z3"
+  ],
+  [
+   "HideContacts:classSearchResultAdapter",
+   "OK",
+   "1 cand | Lgu5/u;::getView"
+  ],
+  [
+   "HideContacts:classSearchConversationAdapter",
+   "WARN",
+   "类级命中但无单方法满足: ['Lgu5/b;', 'Lgu5/e;']"
+  ],
+  [
+   "HideContacts:methodNormalContactCount",
+   "OK",
+   "1 cand | Lcom/tencent/mm/storage/k4;::O"
+  ],
+  [
+   "HideContacts:methodPatMsgInsert",
+   "OK",
+   "1 cand | Lmw3/l;::Rj"
+  ],
+  [
+   "HideContacts:methodSnsInfoToSnsStruct",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/data/a1;::F0"
+  ],
+  [
+   "HideContacts:methodSnsSyncUpdateRedDotCache",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/f3;::H"
+  ],
+  [
+   "HideContacts:methodVoipMpLaunchIncomingCard",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/voipmp/platform/ZIDL_ibmKH7hbMB;::ZIDL_FBV"
+  ],
+  [
+   "HideContacts:methodVoipMpLaunchBanner",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideContacts:methodVoipMpReject",
+   "OK",
+   "1 cand | Lnx5/n3;::kb"
+  ],
+  [
+   "HideContacts:methodVoipMpStartRing",
+   "OK",
+   "1 cand | Lwy5/e;::a"
+  ],
+  [
+   "HideContacts:methodVoipMpStartFgs",
+   "OK",
+   "1 cand | Lgy5/b;::d"
+  ],
+  [
+   "HideContacts:methodVoipMpInsertMsg",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "HideContacts:methodMultiTalkOnInvite",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "HideContacts:methodExitMultiTalk",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "HideContacts:methodVoipShowFloatingCard",
+   "OK",
+   "2 cand | Lvy4/y;::d; Lvy4/y;::t"
+  ],
+  [
+   "HideContacts:methodVoipShowFinishCard",
+   "OK",
+   "1 cand | Lvy4/y;::v"
+  ],
+  [
+   "HideContacts:methodVoipAcceptIncomingCall",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/voip/model/n;::q"
+  ],
+  [
+   "HideContacts:methodVoipStartAcceptVoip",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/voip/model/c0;::C"
+  ],
+  [
+   "HideContacts:methodVoipServiceExSetInviteContent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/voip/model/d3;::p"
+  ],
+  [
+   "HideContacts:methodVoipServiceExReject",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/voip/model/d3;::m"
+  ],
+  [
+   "HideContacts:methodVoipBubbleHandle",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/voip/model/j0;::j"
+  ],
+  [
+   "HideContacts:methodVoipLegacyInsertMsg",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "HideContactsNotifications:methodDealNotify",
+   "OK",
+   "1 cand | Lcom/tencent/mm/booter/notification/x;::d"
+  ],
+  [
+   "HideContactsNotifications:methodNotifyForLightPush",
+   "OK",
+   "1 cand | Lcom/tencent/mm/booter/notification/e0;::f"
+  ],
+  [
+   "CopyWeChatDebugInfo:methodOnClick",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/setting/ui/setting/a5;::onClick"
+  ],
+  [
+   "LaunchInternalUrls:methodOpenUrl",
+   "OK",
+   "1 cand | Lcom/tencent/mm/app/plugin/j;::d"
+  ],
+  [
+   "RemoveEmbeddedAds:ctorNetSceneJSOperateWxData",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveEmbeddedAds:methodBaseTransferRequestOnLoad",
+   "OK",
+   "1 cand | Loy1/d;::b"
+  ],
+  [
+   "RemoveMenuLimits:methodGetMenuItemVisibility1",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveMenuLimits:methodGetMenuItemVisibility2",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveSplashAds:methodIsAdContact",
+   "OK",
+   "1 cand | Lgd1/j;::a"
+  ],
+  [
+   "RemoveSplashAds:methodCheckCanShowAd",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/appbrand/g7;::N2"
+  ],
+  [
+   "RemoveSplashAds:methodAdDataCallback",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/appbrand/jsapi/auth/q0;::a"
+  ],
+  [
+   "RemoveSplashAds:methodSendShouldShowAd",
+   "OK",
+   "1 cand | Lgd1/b0;::l"
+  ],
+  [
+   "RemoveSplashAds:methodShowSplashAd",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/appbrand/ad/jsapi/u;::A"
+  ],
+  [
+   "SkipRewardedAds:methodInjectLibScript",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/appbrand/utils/d3;::h"
+  ],
+  [
+   "SkipRewardedAds:methodPkgReaderH0",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "SkipRewardedAds:methodAssetReaderH0",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "SkipSplash:methodShowSplash",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/appbrand/AppBrandRuntime;::e2"
+  ],
+  [
+   "SpoofHostVersion:ctorCgiLaunchWxaAppFunc1122",
+   "OK",
+   "1 cand | Lhm1/d;::<init>"
+  ],
+  [
+   "AlwaysShowInteractionEntry:methodShowNotifyBar",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/improve/component/header/s0;::invokeSuspend"
+  ],
+  [
+   "AlwaysShowInteractionEntry:methodHideNotifyBar",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/improve/component/header/v0;::invokeSuspend"
+  ],
+  [
+   "AlwaysShowInteractionEntry:methodGetNotifyLayout",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/improve/component/header/ImproveHeaderUIC;::access$getMsgNotifyLayout"
+  ],
+  [
+   "AlwaysShowInteractionEntry:methodGetNotifyContent",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/improve/component/header/ImproveHeaderUIC;::access$getMsgNotifyContent"
+  ],
+  [
+   "AlwaysShowInteractionEntry:methodGetNotifyImg",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/improve/component/header/ImproveHeaderUIC;::access$getMsgNotifyImg"
+  ],
+  [
+   "AlwaysShowInteractionEntry:methodGotoNotifyMsgUI",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/improve/component/header/ImproveHeaderUIC;::gotoNotifyMsgUI"
+  ],
+  [
+   "AntiMomentCommentsDelete:methodSnsSqliteDbExecSql1",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/sns/storage/r2;::A; Lcom/tencent/mm/plugin/sns/storage/r2;::H"
+  ],
+  [
+   "AntiMomentCommentsDelete:methodSnsSqliteDbExecSql2",
+   "OK",
+   "2 cand | Lcom/tencent/mm/plugin/sns/storage/r2;::A; Lcom/tencent/mm/plugin/sns/storage/r2;::H"
+  ],
+  [
+   "AntiMomentCommentsDelete:methodSnsCommentStorageDeleteComment",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/w1;::I1"
+  ],
+  [
+   "AntiMomentCommentsDelete:methodSnsCommentStorageDeleteCommentBySnsId",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/w1;::E1"
+  ],
+  [
+   "AntiMomentCommentsDelete:methodSnsCommentSetCommentDelFlag",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/v1;::p0"
+  ],
+  [
+   "AntiMomentCommentsDelete:methodSnsCommentConvertFromCursor",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/v1;::convertFrom"
+  ],
+  [
+   "AutoRefresh:methodGetSnsCore",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/p4;::Mj"
+  ],
+  [
+   "AutoRefresh:methodDoFpList",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/model/h6;::e"
+  ],
+  [
+   "AutoRefresh:ctorTimelineRequest",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "AutoRefresh:methodHandleNormalResponse",
+   "SIG",
+   "串命中但签名不符: l3;.J(I,I,Ljava/lang/String;,Lgd5/gj6;)V"
+  ],
+  [
+   "AutoRefresh:methodTimelineResponseEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "CustomSourceApp:methodSnsUploadUIInitView",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/SnsUploadUI;::V7"
+  ],
+  [
+   "DisableVideosAutoPlay:methodCheckAutoPlay",
+   "OK",
+   "1 cand | Lpm4/e;::a"
+  ],
+  [
+   "DisableVideosAutoPlay:methodImproveAutoPlayInvoke",
+   "OK",
+   "1 cand | Lfl4/b;::invoke"
+  ],
+  [
+   "DisplayDetails:fieldSnsId",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisplayDetails:fieldUserName",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisplayDetails:fieldCreateTime",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisplayDetails:fieldType",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisplayDetails:methodGetTimeString",
+   "OK",
+   "1 cand | Lcl4/p;::f1"
+  ],
+  [
+   "NoCloseVideoPlayerOnClick:methodVideoOnTouchListenerOnTouch",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/ui/sp;::onTouch"
+  ],
+  [
+   "NoCompressUploadedImages:methodCreatePic",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/o2;::P1"
+  ],
+  [
+   "NoCompressUploadedImages:methodConvertImg2WxamWithoutZip",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sns/storage/o2;::I1"
+  ],
+  [
+   "OpenDetailsOnItemClick:classImproveTimelineItem",
+   "OK",
+   "5 cand | Lzk4/f1;::J; Lzk4/f1;::K; Lzk4/f1;::f"
+  ],
+  [
+   "OpenDetailsOnItemClick:methodItemClickListenerOnClick",
+   "OK",
+   "1 cand | Lqw5/f1;::onClick"
+  ],
+  [
+   "OpenDetailsOnItemClick:methodGetLocalIdString",
+   "OK",
+   "1 cand | Lcl4/p;::U0"
+  ],
+  [
+   "CustomConversationNotifications:methodDealNotify",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "NotificationsEvolved:methodDealNotify",
+   "OK",
+   "1 cand | Lcom/tencent/mm/booter/notification/x;::d"
+  ],
+  [
+   "NotificationsEvolved:methodLoadNotificationAvatar",
+   "OK",
+   "1 cand | Lym/z;::b"
+  ],
+  [
+   "AutoOpenRedPackets:classReceiveLuckyMoneyUnion",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/luckymoney/model/o6;::<init>"
+  ],
+  [
+   "AutoOpenRedPackets:classOpenLuckyMoneyUnion",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/luckymoney/model/i6;::<init>"
+  ],
+  [
+   "AutoOpenRedPackets:classLuckyMoneyNotHookReceiveUI",
+   "OK",
+   "1 cand | Lr42/c;::<clinit>"
+  ],
+  [
+   "AutoOpenRedPackets:methodReceiveUnionOnGYNetEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "AutoOpenRedPackets:methodOpenUnionOnGYNetEnd",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisplayRedPacketDetails:methodOnBindListView",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/luckymoney/ui/t3;::h"
+  ],
+  [
+   "DisplayRedPacketDetails:classNetSceneLuckyMoneyDetail",
+   "WARN",
+   "类级命中但无单方法满足: ['Lcom/tencent/mm/plugin/luckymoney/model/x5;']"
+  ],
+  [
+   "ModifyWalletBalanceDisplay:tickerSetTextAnimated",
+   "OK",
+   "1 cand | Lcom/robinhood/ticker/TickerView;::d"
+  ],
+  [
+   "RemoveSignatureLimits:methodTextWatcherAfterTextChanged",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveSignatureLimits:methodConfirmButtonOnClickListenerOnClick",
+   "SIG",
+   "串命中但签名不符: l1;.onMenuItemClick(Landroid/view/MenuItem;)Z"
+  ],
+  [
+   "RemoveTextStatusLengthLimit:methodStatusTextChanged",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/textstatus/ui/k6;::afterTextChanged"
+  ],
+  [
+   "UploadTransparentAvatars:classMediaTailor",
+   "OK",
+   "1 cand | Lya3/f;::c"
+  ],
+  [
+   "JavaScriptingHook:methodPayMsg",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/collect/ui/WalletCollectQrCodeUI;::g1"
+  ],
+  [
+   "RemoveCommentAds:methodBindAdComment",
+   "OK",
+   "1 cand | Lhi2/v;::h"
+  ],
+  [
+   "RemoveCommentAds:methodBindOldComment",
+   "SIG",
+   "串命中但签名不符: u4;.S(Lqw5/s0;,Landroid/view/View;,Landroid/view/View;,Lfw2/c1;,Lcom/tencent/mm/protocal/protobuf/FinderJumpInfo;,Ljava/lang/String;)V"
+  ],
+  [
+   "AutoLikeSportsRank:ctorSportsRankLike",
+   "OK",
+   "1 cand | Lz92/r;::<init>"
+  ],
+  [
+   "CustomDpi:methodGetDisplayMetrics",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "DisableLowAvailableStorageDetection:methodSplashActivitySplashFinished",
+   "OK",
+   "1 cand | Lcom/tencent/mm/splash/SplashActivity;::s7"
+  ],
+  [
+   "DisableLowAvailableStorageDetection:classStaticValuesHolder",
+   "OK",
+   "1 cand | Lgg5/d1;::<clinit>"
+  ],
+  [
+   "DisableResumeWatchingToast:methodShowRecoveryToast",
+   "OK",
+   "1 cand | Lh94/a;::invoke"
+  ],
+  [
+   "DisableShareScreenshotToast:methodDisplayToast",
+   "FAIL",
+   "无任何候选"
+  ],
+  [
+   "DisableWebViewSafetyWarnings:methodGetIsInterceptEnabled",
+   "OK",
+   "1 cand | Ld55/b;::c"
+  ],
+  [
+   "DisableWebViewSafetyWarnings:methodGetIsUrlSafe",
+   "OK",
+   "43 cand | Lzy0/e;::a; Lzy0/h;::f; Lb86/a;::a"
+  ],
+  [
+   "EnableWebViewFeatures:methodInitWebViewFeatures",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/webview/ui/tools/WebViewUI;::K8"
+  ],
+  [
+   "FakeLocation:methodListener",
+   "OK",
+   "1 cand | Lc61/t;::onLocationChanged"
+  ],
+  [
+   "FakeLocation:methodListenerWgs84",
+   "OK",
+   "1 cand | Lc61/u;::onLocationChanged"
+  ],
+  [
+   "FakeLocation:methodDefaultManager",
+   "OK",
+   "1 cand | Lpf/c;::onLocationChanged"
+  ],
+  [
+   "FeatureFlagManager:classFeatureFlagBase",
+   "OK",
+   "39893 cand | Lcom/tencent/mm/repairer/config/flutter/RepairerConfigFlutterSurfaceControlMaxBufferNum;::b; Lcom/tencent/wechat/aff/mm_foundation/ZIDL_JhX8rYMLB;::ZIDL_B; Lj54/a;::a"
+  ],
+  [
+   "FeatureFlagManager:methodRepairerConfigApiGet",
+   "OK",
+   "1 cand | Ljv5/o1;::c"
+  ],
+  [
+   "ForceTabletMode:methodIsTablet2",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "ForceTabletMode:methodOtherDeviceLoginButtonIsVisible",
+   "OK",
+   "1 cand | Lqb1/h0;::a"
+  ],
+  [
+   "ForceTabletMode:methodCgiCheckLoginAsPad",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "ModifySportsStepCount:methodGetSteps",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sport/model/d;::a"
+  ],
+  [
+   "ModifySportsStepCount:methodUploadSteps",
+   "OK",
+   "1 cand | Lcom/tencent/mm/plugin/sport/model/d;::d"
+  ],
+  [
+   "NerfBackgroundProcessChecker:methodPerformProcessCheck",
+   "OK",
+   "1 cand | Lzw3/b;::run"
+  ],
+  [
+   "PreventModuleDataDeletion:methodNativeFileSystemEntryDelete",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "QrCodeRecord:methodQBarString",
+   "OK",
+   "1 cand | Lr84/v;::g"
+  ],
+  [
+   "RemoveExternalAppSharingSignatureVerify:methodSignCheck",
+   "OK",
+   "1 cand | Lcom/tencent/mm/pluginsdk/model/app/i1;::b"
+  ],
+  [
+   "UseLegacyWalletViewInMePage:methodGetOrderAndCardEntranceInfo",
+   "OK",
+   "1 cand | Ln50/u;::Gj"
+  ],
+  [
+   "UseLegacyWalletViewInMePage:methodMoreTabUIHandlePrefOnClick",
+   "OK",
+   "1 cand | Lcom/tencent/mm/ui/MoreTabUI;::w0"
+  ],
+  [
+   "BlockVoipRingtone:methodPlaySound",
+   "OK",
+   "1 cand | Lv54/u;::Gj"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIsDuringCall",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIsMultiTalking",
+   "OK",
+   "2 cand | Lsq/b;::v; Lsq/b;::w"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIsMultiTalking2",
+   "OK",
+   "2 cand | Lsq/b;::v; Lsq/b;::w"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIsCameraUsing",
+   "OK",
+   "1 cand | Lsq/b;::h"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIsCameraUsing2",
+   "OK",
+   "1 cand | Lsq/b;::i"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIsVoiceUsing",
+   "OK",
+   "2 cand | Lsq/b;::C; Lsq/b;::D"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIsVoiceUsing2",
+   "OK",
+   "2 cand | Lsq/b;::C; Lsq/b;::D"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodCheckAppBrandVoiceUsing",
+   "OK",
+   "2 cand | Lsq/b;::e; Lsq/b;::f"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodCheckAppBrandVoiceUsing2",
+   "OK",
+   "2 cand | Lsq/b;::e; Lsq/b;::f"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodMultiTalkCallBack",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodMultiTalkCallBackV2",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodVoipCallBack",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodIpCallCallBack",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "RemoveLimitsDuringCalls:methodFlutterLinkVoipCallBack",
+   "SKIP",
+   "无方法级串锚点"
+  ],
+  [
+   "VirtualVoipVideo:methodLaunchVoipPage",
+   "OK",
+   "1 cand | Lnx5/i2;::invokeSuspend"
+  ],
+  [
+   "VirtualVoipVideo:methodStartCamera",
+   "OK",
+   "1 cand | Liy5/g0;::invokeSuspend"
+  ]
+ ]
+}

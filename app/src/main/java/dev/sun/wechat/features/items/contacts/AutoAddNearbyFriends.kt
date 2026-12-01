@@ -20,16 +20,25 @@ object AutoAddNearbyFriends : ClickableFeature(), IResolveDex {
     override val categoryIds = listOf(FeatureCategoryIds.CONTACTS_GROUPS)
     override val descriptionRes = R.string.feature_auto_add_nearby_friends_description
 
+    // 8.0.80 起「附近的人」菜单实现从 NearbyPersonUIC(wx78: gw2.z) 搬到 plugin.nearby.ui.v，
+    // 旧日志串（NearbyPersonUIC / showLiveBottomSheet create menu.）在 8.0.80 的 dex 里一条都不剩。
+    // 未混淆的方法名两版一致：78 = v.onCreateMMMenu(Lkj5/i4;)V，80 = v.onCreateMMMenu(Lak5/h4;)V。
     private val methodCreateMenu by dexMethod {
+        searchPackages("com.tencent.mm.plugin.nearby")
         matcher {
-            usingEqStrings("NearbyPersonUIC", "showLiveBottomSheet create menu.")
+            name = "onCreateMMMenu"
         }
     }
 
-    private val methodMenuOnClick by dexMethod {
+    // NearbySayHiListUI 在 78/80 都未混淆，但菜单回调在它的内部类里，且 8.0.80 把类名串改成了
+    // 描述符形式（Lcom/.../NearbySayHiListUI;），按串匹配必然落空。
+    // 改按「包 + 方法名 + 参数表」定位：78 命中 gw2.a0，80 命中 plugin.nearby.ui.x0
+    // （同签名的还有一个 u，是另一个页面的菜单；hook 里已有 itemId != 6 的过滤）。
+    private val methodMenuOnClick by dexMethod(allowMultiple = true) {
+        searchPackages("com.tencent.mm.plugin.nearby.ui")
         matcher {
-            usingEqStrings("com.tencent.mm.plugin.nearby.ui.NearbySayHiListUI")
             name = "onMMMenuItemSelected"
+            paramTypes(MenuItem::class.java, int)
         }
     }
 
